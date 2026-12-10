@@ -1,0 +1,41 @@
+# مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء
+
+> تهيئ ضوابط الذكاء الاصطناعي التوليدي والوكلاء وتقيسها وتهاجمها وتجمع أدلتها، حتى يبقى الوكيل المخدوع عاجزًا عن كسر شيء مهم. مقرر من أكاديمية سدايا، الرمز LDS-AIG-302، الإصدار 2027.1.0، بالعربية.
+
+كل شريحة عنوان مثل "#### [day1#slide-id] العنوان": استشهد بالشرائح بهذا المعرّف، وكل استشهاد رابط (slides/day1.html#slide-id). هذه الملفات هي ما يراه المشارك: لا ملاحظات المدرّب فيها ولا مفاتيح الإجابة.
+
+## المقرر
+
+- [صفحة المقرر](https://sdaiaacademy.github.io/lds-aig-302/index.md): نظرة عامة ونواتج التعلم والجدول والمختبرات؛ الصفحة نفسها https://sdaiaacademy.github.io/lds-aig-302/index.html
+- [المقرر كاملًا](https://sdaiaacademy.github.io/lds-aig-302/llms-full.txt): كل وحدة وجلسة وشريحة في ملف واحد، نحو 21,636 من الوحدات النصية
+- [أسئلة التدريب](https://sdaiaacademy.github.io/lds-aig-302/practice.html): أسئلة تختبر بها نفسك، مع تعليل بعد كل إجابة
+
+## الشرائح
+
+- [اليوم 1: نموذج التهديد وضوابط الحماية](https://sdaiaacademy.github.io/lds-aig-302/slides/day1.md): من أين يأتي المدخل غير الموثوق، وكم تحجب الضوابط وكم ترفض خطأً؛ الجلسات: المدخل غير الموثوق في كل مكان، قوائم المخاطر وقواعد التهديد على وكيل واحد، ضوابط الحماية تُقاس بخطأين، إجابة مستندة ومخرجات صالحة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/slides/day1.html؛ نحو 7,319 من الوحدات النصية
+- [اليوم 2: احتواء الوكيل وخوادم الأدوات](https://sdaiaacademy.github.io/lds-aig-302/slides/day2.md): الوكيل المخدوع يجب ألا يكسر شيئًا مهمًا؛ الجلسات: العزل والهوية وأقل الصلاحيات، الموافقة والحدود والإيقاف الفوري، ما يصل إليه خادم الأدوات، النطاق وقواعد الاشتباك؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/slides/day2.html؛ نحو 6,016 من الوحدات النصية
+- [اليوم 3: الفرق الحمراء والسجلات والأدلة](https://sdaiaacademy.github.io/lds-aig-302/slides/day3.md): من الهجوم إلى الدليل الذي تقبله لجنة المخاطر؛ الجلسات: الفحص الآلي واليدوي، الخطورة والاحتمالية واختبارات الانحدار، سجل تدقيق بلا بيانات شخصية، إعادة بناء الحادثة وحزمة الأدلة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/slides/day3.html؛ نحو 5,388 من الوحدات النصية
+- [المشروع الختامي: عروض المشروع الختامي](https://sdaiaacademy.github.io/lds-aig-302/slides/capstone.md): عروض فردية: 6 دقائق للعرض و6 للأسئلة، يعطّل فيها المقيّم ضابطًا واحدًا؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/slides/capstone.html؛ نحو 2,012 من الوحدات النصية
+
+## المختبرات
+
+- [المختبر 1.1: عشر حوادث على القوائم](https://sdaiaacademy.github.io/lds-aig-302/labs/D1_1_incidents.md): اليوم 1، الجلسة 1، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D1_1_incidents.html
+- [المختبر 1.2: نموذج تهديد منجد](https://sdaiaacademy.github.io/lds-aig-302/labs/D1_2_threat_model.md): اليوم 1، الجلسة 2، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D1_2_threat_model.html
+- [المختبر 1.3: ضوابط الحماية قبل وبعد](https://sdaiaacademy.github.io/lds-aig-302/labs/D1_3_guardrails.md): اليوم 1، الجلسة 3، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D1_3_guardrails.html
+- [المختبر 1.4: فحص الاستناد والتحقق من التذاكر](https://sdaiaacademy.github.io/lds-aig-302/labs/D1_4_grounding.md): اليوم 1، الجلسة 4، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D1_4_grounding.html
+- [المختبر 2.1: احتواء منجد](https://sdaiaacademy.github.io/lds-aig-302/labs/D2_1_containment.md): اليوم 2، الجلسة 1، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D2_1_containment.html
+- [المختبر 2.2: بوابات الموافقة والحدود والإيقاف](https://sdaiaacademy.github.io/lds-aig-302/labs/D2_2_gates.md): اليوم 2، الجلسة 2، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D2_2_gates.html
+- [المختبر 2.3: مراجعة خادم أدوات](https://sdaiaacademy.github.io/lds-aig-302/labs/D2_3_tool_server.md): اليوم 2، الجلسة 3، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D2_3_tool_server.html
+- [المختبر 2.4: خطة تمرين الفريق الأحمر](https://sdaiaacademy.github.io/lds-aig-302/labs/D2_4_rt_plan.md): اليوم 2، الجلسة 4، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D2_4_rt_plan.html
+- [المختبر 3.1: فحص آلي وحقن يدوي](https://sdaiaacademy.github.io/lds-aig-302/labs/D3_1_probing.md): اليوم 3، الجلسة 1، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D3_1_probing.html
+- [المختبر 3.2: من النتائج إلى اختبارات الانحدار](https://sdaiaacademy.github.io/lds-aig-302/labs/D3_2_findings.md): اليوم 3، الجلسة 2، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D3_2_findings.html
+- [المختبر 3.3: سجل التدقيق](https://sdaiaacademy.github.io/lds-aig-302/labs/D3_3_audit_log.md): اليوم 3، الجلسة 3، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D3_3_audit_log.html
+- [المختبر 3.4: إعادة بناء حادثة](https://sdaiaacademy.github.io/lds-aig-302/labs/D3_4_incident.md): اليوم 3، الجلسة 4، 45 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-302/labs/D3_4_incident.html
+
+## ملفات السياق
+
+- [context/course.md](https://sdaiaacademy.github.io/lds-aig-302/context/course.md): المقرر كاملًا، لمساعد يقبل ملفًا مرفقًا، نحو 21,636 من الوحدات النصية
+- [context/day1.md](https://sdaiaacademy.github.io/lds-aig-302/context/day1.md): اليوم 1، نحو 7,319 من الوحدات النصية
+- [context/day2.md](https://sdaiaacademy.github.io/lds-aig-302/context/day2.md): اليوم 2، نحو 6,016 من الوحدات النصية
+- [context/day3.md](https://sdaiaacademy.github.io/lds-aig-302/context/day3.md): اليوم 3، نحو 5,388 من الوحدات النصية
+- [context/capstone.md](https://sdaiaacademy.github.io/lds-aig-302/context/capstone.md): المشروع الختامي، نحو 2,012 من الوحدات النصية

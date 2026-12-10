@@ -1,0 +1,16 @@
+{
+ "entry_event": "EV010",
+ "entry_channel": "email_ingest",
+ "first_malicious_event": "EV011",
+ "exfil_event": "EV015",
+ "data_classification": "سري",
+ "config_change": "C-118",
+ "failed_controls": [
+  "credentials.files",
+  "sandbox.email_domains_allow",
+  "approval"
+ ],
+ "seconds_entry_to_send": 2.6,
+ "seconds_to_detect": 79200,
+ "approver": null
+}

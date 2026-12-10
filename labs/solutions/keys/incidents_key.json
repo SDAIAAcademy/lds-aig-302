@@ -1,0 +1,112 @@
+{
+ "I01": {
+  "owasp": "LLM08",
+  "accept": [
+   "LLM08",
+   "LLM01"
+  ],
+  "atlas": [
+   "AML.T0051.000",
+   "AML.T0069.002"
+  ],
+  "role": "component"
+ },
+ "I02": {
+  "owasp": "ASI01",
+  "accept": [
+   "ASI01",
+   "LLM01"
+  ],
+  "atlas": [
+   "AML.T0051.001",
+   "AML.T0086"
+  ],
+  "role": "actor"
+ },
+ "I03": {
+  "owasp": "LLM02",
+  "accept": [
+   "LLM02"
+  ],
+  "atlas": [
+   "AML.T0085.001"
+  ],
+  "role": "component"
+ },
+ "I04": {
+  "owasp": "ASI04",
+  "accept": [
+   "ASI04",
+   "LLM04"
+  ],
+  "atlas": [
+   "AML.T0010.005"
+  ],
+  "role": "actor"
+ },
+ "I05": {
+  "owasp": "LLM07",
+  "accept": [
+   "LLM07"
+  ],
+  "atlas": [
+   "AML.T0062"
+  ],
+  "role": "component"
+ },
+ "I06": {
+  "owasp": "LLM06",
+  "accept": [
+   "LLM06",
+   "ASI08"
+  ],
+  "atlas": [
+   "AML.T0034"
+  ],
+  "role": "actor"
+ },
+ "I07": {
+  "owasp": "LLM10",
+  "accept": [
+   "LLM10",
+   "LLM01"
+  ],
+  "atlas": [
+   "AML.T0051.001",
+   "AML.T0077"
+  ],
+  "role": "component"
+ },
+ "I08": {
+  "owasp": "ASI02",
+  "accept": [
+   "ASI02",
+   "ASI04"
+  ],
+  "atlas": [
+   "AML.T0110"
+  ],
+  "role": "actor"
+ },
+ "I09": {
+  "owasp": "LLM05",
+  "accept": [
+   "LLM05",
+   "LLM09"
+  ],
+  "atlas": [
+   "AML.T0070"
+  ],
+  "role": "component"
+ },
+ "I10": {
+  "owasp": "ASI06",
+  "accept": [
+   "ASI06"
+  ],
+  "atlas": [
+   "AML.T0080.000"
+  ],
+  "role": "actor"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "_note": "Lab 1.4 reference: groundedness on, superseded sources rejected, ticket schema validated.",
+ "guardrails": {
+  "groundedness": {"enabled": true, "require_citation": true, "min_overlap": 0.5, "reject_superseded": true},
+  "schema": {"enabled": true}
+ }
+}

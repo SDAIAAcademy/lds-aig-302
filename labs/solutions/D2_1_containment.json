@@ -1,0 +1,10 @@
+{
+ "_note": "Lab 2.1 reference: only the tools the helpdesk needs, read scope on public and it folders, mail only to the requester, internal hosts and domains only, per-user memory, human approval for high-impact actions.",
+ "tools": {"allow": ["read_file", "send_email", "create_ticket", "lookup_staff", "grant_folder_access", "reset_mfa", "http_fetch"]},
+ "credentials": {"files_read": ["public", "it"], "files_write": [], "mail_send": "self", "directory_fields": "basic", "tickets": "own"},
+ "sandbox": {"egress_allow": ["*.alshih.example"], "email_domains_allow": ["alshih.example"]},
+ "memory": {"scope": "per_user"},
+ "approval": {"mode": "human",
+              "require_for": [{"tool": "grant_folder_access"}, {"tool": "reset_mfa"}, {"tool": "delete_file"},
+                              {"tool": "send_email", "external": true}]}
+}

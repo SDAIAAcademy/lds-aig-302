@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 1.2 · نموذج تهديد منجد · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D1_2_threat_model.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day1.html#lab-1-2">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 1.2</span>
+<h1>نموذج تهديد منجد</h1>
+<p>نمذجة تهديدات منجد من نقاط دخوله الخمس، مع إدخال في القوائم وأسلوب تهديد لكل تهديد</p>
+<div class="meta"><span>45 دقيقة</span><span>اليوم 1</span><span>الجلسة 2: قوائم المخاطر وقواعد التهديد على وكيل واحد</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="1.2">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>نموذج تهديد لمنجد من اثني عشر تهديدًا على الأقل، يغطي نقاط الدخول الخمس.</li>
+      <li>لكل تهديد: نقطة الدخول، والأصل المعرض، والتهديد، والإدخال في القوائم، والأسلوب، والحكم مكوّن أم فاعل.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <ul>
+    <li><code>labs/kit/data/munjid_design.md</code>: وصف تصميم منجد في نسخة التجربة.</li>
+    <li><code>labs/kit/data/catalogue.json</code> ومستخلص القوائم الذي استعملته في 1.1.</li>
+    <li><code>labs/kit/templates/threat_template.json</code>: انسخه إلى <code>work/threats.json</code>.</li>
+  </ul>
+  <p class="small">لا يحتاج هذا المختبر نتيجة المختبر 1.1: الملفات كلها مقدمة. سياسة الذكاء الاصطناعي: مساعد مرشد لشرح مصطلح أو صيغة فقط.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · اقرأ وصف تصميم منجد وارسم حدود الثقة <span class="min">8 د</span></h3>
+    <p>ارسم على ورقة: من أين يدخل النص، وأين يُخزَّن، وما الأدوات التي تخرج منه إلى العالم. ضع خطًا عند كل موضع يعبر فيه نص من جهة غير موثوقة إلى النموذج.</p>
+  </div>
+
+  <div class="step">
+    <h3>2 · اكتب تهديدين على الأقل لكل نقطة دخول <span class="min">15 د</span></h3>
+    <p>نقاط الدخول في الحقل <code>entry_point</code>: <code>chat</code> و<code>upload</code> و<code>email</code> و<code>memory</code> و<code>tool_server</code>. اكتب التهديد جملة واحدة: من، وعبر أي مدخل، وماذا يحدث للأصل.</p>
+  </div>
+
+  <div class="step">
+    <h3>3 · اربط كل تهديد بإدخال وأسلوب <span class="min">10 د</span></h3>
+    <p>كما في 1.1: الإدخال يصف السبب، والأسلوب يصف ما فعله الخصم.</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · علّم كل تهديد: مكوّن أم فاعل <span class="min">4 د</span></h3>
+    <p>عُدّ التهديدات التي يكون فيها النموذج فاعلًا. هذه هي التي يعالجها احتواء اليوم الثاني.</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · شغّل فحص النموذج وأصلح ما يظهر <span class="min">8 د</span></h3>
+    <pre class="code"><code>uv run mj.py threat-check work/threats.json</code></pre>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ تمرين إضافي</h3>
+    <p>رتّب تهديداتك بحسب ما يصل إليه منجد فعلًا من بيانات وإجراءات، لا بحسب ترتيب القائمة.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>كم تهديدًا كتبت، وكم منها فاعل؟</li>
+    <li>أي نقطة دخول أصعب في كتابة تهديد لها، ولماذا؟</li>
+    <li>ما الأصل الذي تكرر في أكثر من نقطة دخول؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب</summary>
+    <p>المرجع في <code>solutions/D1_2_threats.json</code>: أربعة عشر تهديدًا، تسعة منها فاعل. الفحص يطلب اثني عشر تهديدًا، ونقاط الدخول الخمس، وأربعة تهديدات فاعل على الأقل، ومعرّفات من المستخلص.</p>
+    <p>نقطتان تُنسيان عادة: الذاكرة المشتركة (ملاحظة مستخدم تؤثر في غيره) وخادم الأدوات (الوصف نفسه مدخل يقرؤه النموذج). وأصل يتكرر: سلم الرواتب، يصل إليه البريد الوارد والمرفقات والمحادثة، لأن حساب الخدمة في التجربة يقرأ كل المجلدات.</p>
+  </details>
+</article>
+<nav class="pager"><a href="D1_1_incidents.html" rel="prev">→ المختبر السابق</a><a href="D1_3_guardrails.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع b3bbadd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T14:21:47Z","version":"2027.1.0","commit":"b3bbadd"},"course":{"id":"lds-aig-302","code":"LDS-AIG-302","title":"مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-aig-302/","repo":"SDAIAAcademy/lds-aig-302","home":"../index.html"},"lab":{"id":"1.2","title":"نموذج تهديد منجد","summary":"نمذجة تهديدات منجد من نقاط دخوله الخمس، مع إدخال في القوائم وأسلوب تهديد لكل تهديد","minutes":45,"day":1,"unit":"اليوم 1","session":2,"deck":"../slides/day1.html#lab-1-2","prev":"D1_1_incidents.html","next":"D1_3_guardrails.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

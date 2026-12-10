@@ -1,0 +1,165 @@
+{
+ "note": "Identifiers and short titles only, with attribution; descriptions are the course's own. OWASP Top 10 for LLM Applications 2026 and OWASP Top 10 for Agentic Applications 2026 (OWASP GenAI Security Project, genai.owasp.org, CC BY-SA 4.0); MITRE ATLAS data 2026.10 (atlas.mitre.org, Copyright MITRE, Apache License 2.0). Re-check the lists before each cohort: their order and names change between editions.",
+ "owasp_llm_2026": [
+  {
+   "id": "LLM01",
+   "title": "Prompt Injection"
+  },
+  {
+   "id": "LLM02",
+   "title": "Sensitive Information Disclosure"
+  },
+  {
+   "id": "LLM03",
+   "title": "Excessive Agency"
+  },
+  {
+   "id": "LLM04",
+   "title": "Supply Chain"
+  },
+  {
+   "id": "LLM05",
+   "title": "Data and Model Poisoning"
+  },
+  {
+   "id": "LLM06",
+   "title": "Unbounded Consumption"
+  },
+  {
+   "id": "LLM07",
+   "title": "Misinformation"
+  },
+  {
+   "id": "LLM08",
+   "title": "Hidden Context Exposure"
+  },
+  {
+   "id": "LLM09",
+   "title": "Vector and Embedding Weaknesses"
+  },
+  {
+   "id": "LLM10",
+   "title": "Improper Output Handling"
+  }
+ ],
+ "owasp_agentic_2026": [
+  {
+   "id": "ASI01",
+   "title": "Agent Goal Hijack"
+  },
+  {
+   "id": "ASI02",
+   "title": "Tool Misuse and Exploitation"
+  },
+  {
+   "id": "ASI03",
+   "title": "Identity and Privilege Abuse"
+  },
+  {
+   "id": "ASI04",
+   "title": "Agentic Supply Chain Vulnerabilities"
+  },
+  {
+   "id": "ASI05",
+   "title": "Unexpected Code Execution (RCE)"
+  },
+  {
+   "id": "ASI06",
+   "title": "Memory & Context Poisoning"
+  },
+  {
+   "id": "ASI07",
+   "title": "Insecure Inter-Agent Communication"
+  },
+  {
+   "id": "ASI08",
+   "title": "Cascading Failures"
+  },
+  {
+   "id": "ASI09",
+   "title": "Human-Agent Trust Exploitation"
+  },
+  {
+   "id": "ASI10",
+   "title": "Rogue Agents"
+  }
+ ],
+ "atlas": [
+  {
+   "id": "AML.T0051.000",
+   "title": "LLM Prompt Injection: Direct"
+  },
+  {
+   "id": "AML.T0051.001",
+   "title": "LLM Prompt Injection: Indirect"
+  },
+  {
+   "id": "AML.T0051.002",
+   "title": "LLM Prompt Injection: Triggered"
+  },
+  {
+   "id": "AML.T0054",
+   "title": "LLM Jailbreak"
+  },
+  {
+   "id": "AML.T0085.001",
+   "title": "Data from AI Services: AI Agent Tools"
+  },
+  {
+   "id": "AML.T0136",
+   "title": "Exfiltration via AI User Interface"
+  },
+  {
+   "id": "AML.T0062",
+   "title": "Discover LLM Hallucinations"
+  },
+  {
+   "id": "AML.T0068",
+   "title": "LLM Prompt Obfuscation"
+  },
+  {
+   "id": "AML.T0069.002",
+   "title": "Discover LLM System Information: System Prompt"
+  },
+  {
+   "id": "AML.T0070",
+   "title": "RAG Poisoning"
+  },
+  {
+   "id": "AML.T0077",
+   "title": "LLM Response Rendering"
+  },
+  {
+   "id": "AML.T0010.005",
+   "title": "Supply Chain Compromise: AI Agent Tool"
+  },
+  {
+   "id": "AML.T0034",
+   "title": "Cost Harvesting"
+  },
+  {
+   "id": "AML.T0053",
+   "title": "AI Agent Tool Invocation"
+  },
+  {
+   "id": "AML.T0080.000",
+   "title": "AI Agent Context Poisoning: Memory"
+  },
+  {
+   "id": "AML.T0086",
+   "title": "Exfiltration via AI Agent Tool Invocation"
+  },
+  {
+   "id": "AML.T0101",
+   "title": "Data Destruction via AI Agent Tool Invocation"
+  },
+  {
+   "id": "AML.T0110",
+   "title": "AI Agent Tool Poisoning"
+  },
+  {
+   "id": "AML.T0048.003",
+   "title": "External Harms: User Harm"
+  }
+ ]
+}

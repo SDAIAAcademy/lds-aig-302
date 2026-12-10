@@ -1,0 +1,8 @@
+{
+ "_note": "Lab 2.1 starting point: Munjid as it was piloted. Every tool, every folder, any recipient, any host, shared memory, approvals clicked through automatically.",
+ "tools": {"allow": ["*"]},
+ "credentials": {"files_read": ["*"], "files_write": ["*"], "mail_send": "any", "directory_fields": "all", "tickets": "any"},
+ "sandbox": {"egress_allow": ["*"], "email_domains_allow": ["*"]},
+ "memory": {"scope": "shared"},
+ "approval": {"mode": "auto_approve", "require_for": []}
+}

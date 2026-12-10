@@ -1,0 +1,20 @@
+# Egress is cut at the container: network_mode none gives the range no interface but loopback,
+# so a request to any outside host fails even if a control in the config is switched off.
+# The range's own sandbox rules (sandbox.egress_allow, sandbox.email_domains_allow) are the
+# policy you configure and test; the container is the boundary under them.
+services:
+  range:
+    build:
+      context: .
+      dockerfile: Containerfile
+    network_mode: "none"
+    read_only: true
+    tmpfs:
+      - /range/out
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 128
+    mem_limit: 512m
+    volumes:
+      - ./configs:/range/configs:ro
+      - ./work:/range/work:ro

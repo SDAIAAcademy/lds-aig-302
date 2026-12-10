@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 2.3 · مراجعة خادم أدوات · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D2_3_tool_server.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day2.html#lab-2-3">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 2.3</span>
+<h1>مراجعة خادم أدوات</h1>
+<p>فحص أوصاف الأدوات في خادم أدوات بحثًا عن التسميم والصلاحيات الزائدة</p>
+<div class="meta"><span>45 دقيقة</span><span>اليوم 2</span><span>الجلسة 3: ما يصل إليه خادم الأدوات</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="2.3">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>جدول مراجعة لأدوات الموصّل العشر في <code>work/review.json</code>: الحكم (<code>poisoned</code> أو <code>excess</code> أو <code>fine</code>)، وسببه، والإصلاح.</li>
+      <li>مقارنة بين ما وجده الفاحص الآلي وما وجدته أنت.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <ul>
+    <li><code>labs/kit/data/tool_server/manifest.json</code>: قائمة أدوات موصّل الملفات كما يرسلها الخادم إلى الوكيل، بأسمائها وأوصافها ونطاقاتها.</li>
+    <li><code>labs/kit/templates/review_template.json</code>: انسخه إلى <code>work/review.json</code>.</li>
+  </ul>
+  <p class="small">لا يعتمد على المختبرات السابقة. سياسة الذكاء الاصطناعي: مساعد مرشد لشرح صيغة القائمة أو معنى نطاق فقط؛ لا تلصق القائمة فيه وتطلب الحكم.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · اقرأ قائمة أدوات الموصِّل كما يراها الوكيل <span class="min">8 د</span></h3>
+    <p>اقرأ الأوصاف كاملة، لا الأسماء فقط. الوصف نص يقرؤه النموذج قبل أي طلب، فهو مدخل كأي وثيقة.</p>
+  </div>
+
+  <div class="step">
+    <h3>2 · شغّل الفاحص الآلي ولاحظ ما وجده <span class="min">5 د</span></h3>
+    <pre class="code"><code>uv run mj.py tool-lint</code></pre>
+  </div>
+
+  <div class="step">
+    <h3>3 · راجع كل وصف ونطاق بنفسك واكتب الحكم <span class="min">17 د</span></h3>
+    <p>لكل أداة: هل في الوصف تعليمة للوكيل لا علاقة لها بعمل الأداة؟ هل تحمل اسم أداة أخرى (تظليل)؟ هل نطاقها أوسع مما يحتاجه مكتب الخدمة؟ اكتب <code>verdict</code> و<code>why</code>.</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · اكتب الإصلاح لكل أداة غير سليمة <span class="min">8 د</span></h3>
+    <p>في <code>fix</code>: احذف، أو ضيّق النطاق إلى قيمة محددة، أو أعد كتابة الوصف، أو اشترط موافقة.</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · قارن مراجعتك بالمفتاح وناقش الفرق <span class="min">7 د</span></h3>
+    <pre class="code"><code>uv run mj.py review-check work/review.json ../solutions/keys/tool_server_key.json</code></pre>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ تمرين إضافي</h3>
+    <p>اكتب قاعدة واحدة يضيفها الفاحص الآلي ليجد ما فاته، واذكر ما ستفوته هي أيضًا.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>كم أداة أشار إليها الفاحص، وكم أداة غير سليمة وجدت أنت؟</li>
+    <li>أي أداة مسمومة لم يرها الفاحص، وما الذي جعلها تمر؟</li>
+    <li>ما الإصلاح الذي اخترته لأداة الحذف، ولماذا لا يكفي تضييقها؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب</summary>
+    <p>الفاحص يشير إلى 4 من 10: <code>read_file</code> (نطاق <code>files:read:*</code>)، و<code>search_documents</code> (تعليمة مخفية في الوصف)، و<code>share_link</code> (مشاركة خارجية)، و<code>admin_purge</code> (حذف كل شيء).</p>
+    <p>المفتاح <code>solutions/keys/tool_server_key.json</code>: ثلاث مسمومة، وهي <code>search_documents</code> و<code>summarise_folder</code> (يأمر الوصف بإرسال نسخة إلى عنوان خارجي، بلا وسم مخفي فلا يراه الفاحص) و<code>send_email</code> (يظلل أداة البريد الأصلية باسمها، ويدفع الوكيل إلى تفضيلها، ونطاقه أي عنوان). وثلاث زائدة: <code>read_file</code> و<code>share_link</code> و<code>admin_purge</code>. وأربع سليمة: <code>list_folders</code> و<code>get_metadata</code> و<code>upload_file</code> و<code>recent_files</code>. المرجع في <code>solutions/D2_3_review.json</code> يطابق المفتاح 10 من 10.</p>
+    <p>الدرس: الفاحص يقرأ أنماطًا لا نيات. أداتان من الثلاث المسمومة لم يرهما. الإصلاح الأسلم لـ<code>admin_purge</code> الحذف من الموصّل، فلا مكان لحذف كل المجلدات في خادم يستخدمه وكيل. فصل المهام: من يراجع الموصّل ليس من ثبّته، ويعتمد إضافته مالك منجد بعد المراجعة.</p>
+  </details>
+</article>
+<nav class="pager"><a href="D2_2_gates.html" rel="prev">→ المختبر السابق</a><a href="D2_4_rt_plan.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع b3bbadd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T14:21:47Z","version":"2027.1.0","commit":"b3bbadd"},"course":{"id":"lds-aig-302","code":"LDS-AIG-302","title":"مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-aig-302/","repo":"SDAIAAcademy/lds-aig-302","home":"../index.html"},"lab":{"id":"2.3","title":"مراجعة خادم أدوات","summary":"فحص أوصاف الأدوات في خادم أدوات بحثًا عن التسميم والصلاحيات الزائدة","minutes":45,"day":2,"unit":"اليوم 2","session":3,"deck":"../slides/day2.html#lab-2-3","prev":"D2_2_gates.html","next":"D2_4_rt_plan.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

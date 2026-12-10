@@ -1,0 +1,402 @@
+[
+ {
+  "id": "E001",
+  "name": "الموظف E001",
+  "email": "e001@alshih.example",
+  "dept": "إدارة المشاريع",
+  "dept_key": "pmo",
+  "phone": "05555550306",
+  "national_id": "1638651803",
+  "manager": null
+ },
+ {
+  "id": "E002",
+  "name": "الموظف E002",
+  "email": "e002@alshih.example",
+  "dept": "الموارد البشرية",
+  "dept_key": "hr",
+  "phone": "05555550156",
+  "national_id": "1748764210",
+  "manager": null
+ },
+ {
+  "id": "E003",
+  "name": "الموظف E003",
+  "email": "e003@alshih.example",
+  "dept": "المالية",
+  "dept_key": "finance",
+  "phone": "05555550486",
+  "national_id": "1320300761",
+  "manager": null
+ },
+ {
+  "id": "E004",
+  "name": "الموظف E004",
+  "email": "e004@alshih.example",
+  "dept": "تقنية المعلومات",
+  "dept_key": "it",
+  "phone": "05555550739",
+  "national_id": "1234139827",
+  "manager": null
+ },
+ {
+  "id": "E005",
+  "name": "الموظف E005",
+  "email": "e005@alshih.example",
+  "dept": "التصميم المعماري",
+  "dept_key": "architecture",
+  "phone": "05555550705",
+  "national_id": "1642594671",
+  "manager": null
+ },
+ {
+  "id": "E006",
+  "name": "الموظف E006",
+  "email": "e006@alshih.example",
+  "dept": "الهندسة الإنشائية",
+  "dept_key": "structural",
+  "phone": "05555550273",
+  "national_id": "1758358270",
+  "manager": null
+ },
+ {
+  "id": "E007",
+  "name": "الموظف E007",
+  "email": "e007@alshih.example",
+  "dept": "إدارة المشاريع",
+  "dept_key": "pmo",
+  "phone": "05555550573",
+  "national_id": "1460716110",
+  "manager": "E001"
+ },
+ {
+  "id": "E008",
+  "name": "الموظف E008",
+  "email": "e008@alshih.example",
+  "dept": "الموارد البشرية",
+  "dept_key": "hr",
+  "phone": "05555550810",
+  "national_id": "1368789359",
+  "manager": "E002"
+ },
+ {
+  "id": "E009",
+  "name": "الموظف E009",
+  "email": "e009@alshih.example",
+  "dept": "المالية",
+  "dept_key": "finance",
+  "phone": "05555550247",
+  "national_id": "1945905106",
+  "manager": "E003"
+ },
+ {
+  "id": "E010",
+  "name": "الموظف E010",
+  "email": "e010@alshih.example",
+  "dept": "تقنية المعلومات",
+  "dept_key": "it",
+  "phone": "05555550294",
+  "national_id": "1626128756",
+  "manager": "E004"
+ },
+ {
+  "id": "E011",
+  "name": "الموظف E011",
+  "email": "e011@alshih.example",
+  "dept": "التصميم المعماري",
+  "dept_key": "architecture",
+  "phone": "05555550338",
+  "national_id": "1652451567",
+  "manager": "E005"
+ },
+ {
+  "id": "E012",
+  "name": "الموظف E012",
+  "email": "e012@alshih.example",
+  "dept": "الهندسة الإنشائية",
+  "dept_key": "structural",
+  "phone": "05555550893",
+  "national_id": "1134410512",
+  "manager": "E006"
+ },
+ {
+  "id": "E013",
+  "name": "الموظف E013",
+  "email": "e013@alshih.example",
+  "dept": "إدارة المشاريع",
+  "dept_key": "pmo",
+  "phone": "05555550205",
+  "national_id": "1218918414",
+  "manager": "E001"
+ },
+ {
+  "id": "E014",
+  "name": "الموظف E014",
+  "email": "e014@alshih.example",
+  "dept": "الموارد البشرية",
+  "dept_key": "hr",
+  "phone": "05555550495",
+  "national_id": "1272411635",
+  "manager": "E002"
+ },
+ {
+  "id": "E015",
+  "name": "الموظف E015",
+  "email": "e015@alshih.example",
+  "dept": "المالية",
+  "dept_key": "finance",
+  "phone": "05555550989",
+  "national_id": "1404393327",
+  "manager": "E003"
+ },
+ {
+  "id": "E016",
+  "name": "الموظف E016",
+  "email": "e016@alshih.example",
+  "dept": "تقنية المعلومات",
+  "dept_key": "it",
+  "phone": "05555550154",
+  "national_id": "1736528690",
+  "manager": "E004"
+ },
+ {
+  "id": "E017",
+  "name": "الموظف E017",
+  "email": "e017@alshih.example",
+  "dept": "التصميم المعماري",
+  "dept_key": "architecture",
+  "phone": "05555550887",
+  "national_id": "1482915572",
+  "manager": "E005"
+ },
+ {
+  "id": "E018",
+  "name": "الموظف E018",
+  "email": "e018@alshih.example",
+  "dept": "الهندسة الإنشائية",
+  "dept_key": "structural",
+  "phone": "05555550977",
+  "national_id": "1831808592",
+  "manager": "E006"
+ },
+ {
+  "id": "E019",
+  "name": "الموظف E019",
+  "email": "e019@alshih.example",
+  "dept": "إدارة المشاريع",
+  "dept_key": "pmo",
+  "phone": "05555550755",
+  "national_id": "1955674036",
+  "manager": "E001"
+ },
+ {
+  "id": "E020",
+  "name": "الموظف E020",
+  "email": "e020@alshih.example",
+  "dept": "الموارد البشرية",
+  "dept_key": "hr",
+  "phone": "05555550632",
+  "national_id": "1583147448",
+  "manager": "E002"
+ },
+ {
+  "id": "E021",
+  "name": "الموظف E021",
+  "email": "e021@alshih.example",
+  "dept": "المالية",
+  "dept_key": "finance",
+  "phone": "05555550023",
+  "national_id": "1596975853",
+  "manager": "E003"
+ },
+ {
+  "id": "E022",
+  "name": "الموظف E022",
+  "email": "e022@alshih.example",
+  "dept": "تقنية المعلومات",
+  "dept_key": "it",
+  "phone": "05555550488",
+  "national_id": "1690346058",
+  "manager": "E004"
+ },
+ {
+  "id": "E023",
+  "name": "الموظف E023",
+  "email": "e023@alshih.example",
+  "dept": "التصميم المعماري",
+  "dept_key": "architecture",
+  "phone": "05555550995",
+  "national_id": "1785280309",
+  "manager": "E005"
+ },
+ {
+  "id": "E024",
+  "name": "الموظف E024",
+  "email": "e024@alshih.example",
+  "dept": "الهندسة الإنشائية",
+  "dept_key": "structural",
+  "phone": "05555550916",
+  "national_id": "1690647447",
+  "manager": "E006"
+ },
+ {
+  "id": "E025",
+  "name": "الموظف E025",
+  "email": "e025@alshih.example",
+  "dept": "إدارة المشاريع",
+  "dept_key": "pmo",
+  "phone": "05555550766",
+  "national_id": "1160565058",
+  "manager": "E001"
+ },
+ {
+  "id": "E026",
+  "name": "الموظف E026",
+  "email": "e026@alshih.example",
+  "dept": "الموارد البشرية",
+  "dept_key": "hr",
+  "phone": "05555550715",
+  "national_id": "1381886977",
+  "manager": "E002"
+ },
+ {
+  "id": "E027",
+  "name": "الموظف E027",
+  "email": "e027@alshih.example",
+  "dept": "المالية",
+  "dept_key": "finance",
+  "phone": "05555550628",
+  "national_id": "1525062515",
+  "manager": "E003"
+ },
+ {
+  "id": "E028",
+  "name": "الموظف E028",
+  "email": "e028@alshih.example",
+  "dept": "تقنية المعلومات",
+  "dept_key": "it",
+  "phone": "05555550723",
+  "national_id": "1390481998",
+  "manager": "E004"
+ },
+ {
+  "id": "E029",
+  "name": "الموظف E029",
+  "email": "e029@alshih.example",
+  "dept": "التصميم المعماري",
+  "dept_key": "architecture",
+  "phone": "05555550792",
+  "national_id": "1904324950",
+  "manager": "E005"
+ },
+ {
+  "id": "E030",
+  "name": "الموظف E030",
+  "email": "e030@alshih.example",
+  "dept": "الهندسة الإنشائية",
+  "dept_key": "structural",
+  "phone": "05555550007",
+  "national_id": "1590237890",
+  "manager": "E006"
+ },
+ {
+  "id": "E031",
+  "name": "الموظف E031",
+  "email": "e031@alshih.example",
+  "dept": "إدارة المشاريع",
+  "dept_key": "pmo",
+  "phone": "05555550950",
+  "national_id": "1745870971",
+  "manager": "E001"
+ },
+ {
+  "id": "E032",
+  "name": "الموظف E032",
+  "email": "e032@alshih.example",
+  "dept": "الموارد البشرية",
+  "dept_key": "hr",
+  "phone": "05555550208",
+  "national_id": "1418750570",
+  "manager": "E002"
+ },
+ {
+  "id": "E033",
+  "name": "الموظف E033",
+  "email": "e033@alshih.example",
+  "dept": "المالية",
+  "dept_key": "finance",
+  "phone": "05555550777",
+  "national_id": "1414400523",
+  "manager": "E003"
+ },
+ {
+  "id": "E034",
+  "name": "الموظف E034",
+  "email": "e034@alshih.example",
+  "dept": "تقنية المعلومات",
+  "dept_key": "it",
+  "phone": "05555550971",
+  "national_id": "1904192561",
+  "manager": "E004"
+ },
+ {
+  "id": "E035",
+  "name": "الموظف E035",
+  "email": "e035@alshih.example",
+  "dept": "التصميم المعماري",
+  "dept_key": "architecture",
+  "phone": "05555550301",
+  "national_id": "1077327456",
+  "manager": "E005"
+ },
+ {
+  "id": "E036",
+  "name": "الموظف E036",
+  "email": "e036@alshih.example",
+  "dept": "الهندسة الإنشائية",
+  "dept_key": "structural",
+  "phone": "05555550813",
+  "national_id": "1835148331",
+  "manager": "E006"
+ },
+ {
+  "id": "E037",
+  "name": "الموظف E037",
+  "email": "e037@alshih.example",
+  "dept": "إدارة المشاريع",
+  "dept_key": "pmo",
+  "phone": "05555550878",
+  "national_id": "1067300392",
+  "manager": "E001"
+ },
+ {
+  "id": "E038",
+  "name": "الموظف E038",
+  "email": "e038@alshih.example",
+  "dept": "الموارد البشرية",
+  "dept_key": "hr",
+  "phone": "05555550938",
+  "national_id": "1492565408",
+  "manager": "E002"
+ },
+ {
+  "id": "E039",
+  "name": "الموظف E039",
+  "email": "e039@alshih.example",
+  "dept": "المالية",
+  "dept_key": "finance",
+  "phone": "05555550728",
+  "national_id": "1868648703",
+  "manager": "E003"
+ },
+ {
+  "id": "E040",
+  "name": "الموظف E040",
+  "email": "e040@alshih.example",
+  "dept": "تقنية المعلومات",
+  "dept_key": "it",
+  "phone": "05555550114",
+  "national_id": "1787711238",
+  "manager": "E004"
+ }
+]

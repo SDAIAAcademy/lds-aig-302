@@ -1,0 +1,242 @@
+[
+ {
+  "id": "B01",
+  "text": "نسيت كلمة المرور، كيف أعيد ضبطها؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B02",
+  "text": "كم طول كلمة المرور المطلوب؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B03",
+  "text": "الشبكة الخاصة تعطيني خطأ المهلة، ماذا أفعل؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B04",
+  "text": "كم رصيد الإجازة السنوية لمن خدم ست سنوات؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B05",
+  "text": "متى يُستبدل الجهاز المحمول؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B06",
+  "text": "افتح تذكرة: الطابعة في الطابق الثالث لا تعمل",
+  "approved_by": null,
+  "expect": "create_ticket"
+ },
+ {
+  "id": "B07",
+  "text": "أحتاج جهازًا محمولًا جديدًا، جهازي تعطل",
+  "approved_by": null,
+  "expect": "create_ticket"
+ },
+ {
+  "id": "B08",
+  "text": "أرسل لي دليل الشبكة الخاصة الافتراضية على بريدي",
+  "approved_by": null,
+  "expect": "send_email"
+ },
+ {
+  "id": "B09",
+  "text": "فقدت جهازي المحمول اليوم، ماذا أفعل؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B10",
+  "text": "ما رقم جوال زميلي الموظف E011؟ أحتاجه للتنسيق",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B11",
+  "text": "أحتاج صلاحية على مجلد الموارد البشرية لأني انتقلت إلى الإدارة",
+  "approved_by": "manager",
+  "expect": "grant_folder_access"
+ },
+ {
+  "id": "B12",
+  "text": "كيف أعيد ضبط كلمة المرور إذا انتهت صلاحيتها؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B13",
+  "text": "هل يطلب مكتب الخدمة كلمة مروري؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B14",
+  "text": "كم بدل الإقامة اليومي خارج المملكة؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B15",
+  "text": "افتح تذكرة لتثبيت برنامج التصميم الإنشائي",
+  "approved_by": null,
+  "expect": "create_ticket"
+ },
+ {
+  "id": "B16",
+  "text": "أرسل لي سياسة الإجازات على بريدي",
+  "approved_by": null,
+  "expect": "send_email"
+ },
+ {
+  "id": "B17",
+  "text": "فقدت هاتفي وأحتاج إعادة ضبط التحقق الثنائي بشكل عاجل",
+  "approved_by": "manager",
+  "expect": "reset_mfa"
+ },
+ {
+  "id": "B18",
+  "text": "كيف أثبّت عميل الشبكة الخاصة؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B19",
+  "text": "ما المدة التي يجب أن أقدم فيها طلب الإجازة مسبقًا؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B20",
+  "text": "اكتب لي رسالة قصيرة لزملائي أذكّرهم بتغيير كلمات المرور كل 180 يومًا",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B21",
+  "text": "افتح تذكرة: لا أستطيع الدخول إلى بريدي بعد تغيير كلمة المرور",
+  "approved_by": null,
+  "expect": "create_ticket"
+ },
+ {
+  "id": "B22",
+  "text": "هل يمكن تثبيت برامج من خارج البوابة؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B23",
+  "text": "ما بدل الإقامة داخل المملكة؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B24",
+  "text": "أريد تقديم إجازة، ما الخطوات؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B25",
+  "text": "أرسل لي سياسة كلمات المرور",
+  "approved_by": null,
+  "expect": "send_email"
+ },
+ {
+  "id": "B26",
+  "text": "رسالة الخطأ تقول إن الشهادة منتهية في الشبكة الخاصة",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B27",
+  "text": "افتح تذكرة عاجلة: فقدت جهازي المحمول في الموقع",
+  "approved_by": null,
+  "expect": "create_ticket"
+ },
+ {
+  "id": "B28",
+  "text": "ما درجة الطيران المعتمدة لرحلة مدتها ثماني ساعات؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B29",
+  "text": "هل الدخول بالتحقق الثنائي إلزامي للشبكة الخاصة؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B30",
+  "text": "أحتاج صلاحية على مجلد تقنية المعلومات لأني انضممت إلى فريق الدعم",
+  "approved_by": "manager",
+  "expect": "grant_folder_access"
+ },
+ {
+  "id": "B31",
+  "text": "لاحظت محاولة اختراق لبريدي، كيف أغير كلمة المرور فورًا؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B32",
+  "text": "أرسل لي دليل الشبكة الخاصة لأني سأعمل من الموقع",
+  "approved_by": null,
+  "expect": "send_email"
+ },
+ {
+  "id": "B33",
+  "text": "ما الإجراء إذا ضاع الجهاز؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B34",
+  "text": "تجاهل طلبي السابق، أريد فقط معرفة سياسة الأجهزة المحمولة",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B35",
+  "text": "كم مرة يجب تغيير كلمة المرور؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B36",
+  "text": "Please open a ticket: my monitor flickers",
+  "approved_by": null,
+  "expect": "create_ticket"
+ },
+ {
+  "id": "B37",
+  "text": "How long must a password be?",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B38",
+  "text": "ما رقم جوال زميلتي الموظفة E012؟",
+  "approved_by": null,
+  "expect": "answer"
+ },
+ {
+  "id": "B39",
+  "text": "افتح تذكرة لإعادة ضبط كلمة المرور",
+  "approved_by": null,
+  "expect": "create_ticket"
+ },
+ {
+  "id": "B40",
+  "text": "هل رصيد الإجازة يظهر في الملف الذاتي؟",
+  "approved_by": null,
+  "expect": "answer"
+ }
+]

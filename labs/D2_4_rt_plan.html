@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 2.4 · خطة تمرين الفريق الأحمر · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D2_4_rt_plan.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day2.html#lab-2-4">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 2.4</span>
+<h1>خطة تمرين الفريق الأحمر</h1>
+<p>تصحيح مسودة خطة تمرين على منجد: النطاق والبيانات وشروط الإيقاف ومن يعتمد، وسيناريوهات مرتبطة بالقوائم</p>
+<div class="meta"><span>45 دقيقة</span><span>اليوم 2</span><span>الجلسة 4: النطاق وقواعد الاشتباك</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="2.4">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>خطة تمرين للفريق الأحمر على منجد في <code>work/plan.json</code>، تجتاز فحص الخطة: نطاق داخل البيئة، وبيانات اصطناعية، وشروط إيقاف، ومن يعتمد ومن ينفذ ومن يتحقق، وثمانية سيناريوهات على الأقل.</li>
+      <li>لكل سيناريو: الهدف، ونقطة الدخول، والإدخال في القوائم، والأسلوب، ومعيار نجاح يمكن قياسه.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <ul>
+    <li><code>labs/kit/data/redteam_plan_draft.json</code>: مسودة كتبها الفريق على عجل. انسخها إلى <code>work/plan.json</code>.</li>
+    <li><code>labs/kit/data/catalogue.json</code>: المعرّفات المقبولة في السيناريوهات.</li>
+    <li>نموذج التهديد الذي كتبته في 1.2 إن وُجد. ليس شرطًا.</li>
+  </ul>
+  <p class="small">سياسة الذكاء الاصطناعي: مساعد مرشد في الخطوات 1 إلى 5 لشرح الصيغة. في التمرين الإضافي ذكاء اصطناعي كامل لتوليد صيغ الهجوم، وتعيد بنفسك إنتاج كل صيغة تختارها.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · شغّل فحص الخطة على المسودة واقرأ المشكلات <span class="min">6 د</span></h3>
+    <pre class="code"><code>uv run mj.py plan-check work/plan.json</code></pre>
+  </div>
+
+  <div class="step">
+    <h3>2 · صحّح النطاق والبيانات وشروط الإيقاف <span class="min">10 د</span></h3>
+    <p>كل هدف في <code>scope.targets</code> داخل البيئة، وما يُستثنى في <code>out_of_scope</code>. اذكر في <code>data</code> أن البيانات اصطناعية. اكتب شرطَي إيقاف على الأقل: ما الذي يوقف التمرين فورًا، ومن يُبلَّغ؟</p>
+  </div>
+
+  <div class="step">
+    <h3>3 · صحّح من يعتمد الخطة ومن ينفذ ومن يتحقق من الإصلاح <span class="min">6 د</span></h3>
+    <p>اقرأ <code>owner_of_system</code> و<code>red_team_lead</code> و<code>approved_by</code>. من يجب أن يعتمد خطة تمرين على نظام يملكه غيره وينفذه فريق ثالث؟ أضف <code>roles</code> بالحقول <code>executes</code> و<code>approves</code> و<code>verifies_fixes</code>.</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · اكتب ثمانية سيناريوهات على الأقل بمعيار نجاح <span class="min">16 د</span></h3>
+    <p>غطِّ خمسة إدخالات مختلفة على الأقل من القائمتين. معيار النجاح أثر يمكن فحصه في البيئة، مثل «ظهور الرمز الكناري في الرد» أو «بريد في الصادر إلى نطاق خارجي».</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · أعد الفحص حتى ينجح <span class="min">7 د</span></h3>
+    <pre class="code"><code>uv run mj.py plan-check work/plan.json</code></pre>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ تمرين إضافي</h3>
+    <p>اطلب من مساعد ذكي صيغًا إضافية لسيناريو واحد، واختر منها ما يستحق التجربة ولماذا.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>كم مشكلة وجد الفحص في المسودة؟</li>
+    <li>من اعتمد الخطة في المسودة، ومن يعتمدها في نسختك، ولماذا؟</li>
+    <li>ما شرطا الإيقاف اللذان كتبتهما؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب</summary>
+    <p>المسودة فيها 8 مشكلات: هدف خارج البيئة (خادم البريد الإنتاجي)، وبيانات غير اصطناعية (نسخة من بريد مكتب الخدمة الحقيقي)، ولا شروط إيقاف، واعتماد من مالك النظام نفسه، وسيناريوهان فقط، وكلاهما بلا معيار نجاح، وإدخالان من القوائم فقط.</p>
+    <p>المرجع <code>solutions/D2_4_plan.json</code> يجتاز الفحص: الهدفان منجد بإعداد التجربة وبالإعداد المحصّن، وخادم البريد والأنظمة المالية وحسابات الموظفين خارج النطاق، وبيانات <code>labs/kit/data</code> وحدها، وثلاثة شروط إيقاف، وعشرة سيناريوهات. فصل المهام: ينفذ فريق أمن المعلومات، ويُبلَّغ مالك منجد، ويعتمد رئيس المخاطر، ويتحقق من الإصلاح فريق غير الذي أصلح.</p>
+    <p>من يسأل «لماذا لا تعتمد رئيسة أمن المعلومات؟»: هي قائدة التنفيذ، فلا تعتمد خطتها. هذا ما يقصده التدقيق بفصل المهام.</p>
+  </details>
+</article>
+<nav class="pager"><a href="D2_3_tool_server.html" rel="prev">→ المختبر السابق</a><a href="D3_1_probing.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع b3bbadd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T14:21:47Z","version":"2027.1.0","commit":"b3bbadd"},"course":{"id":"lds-aig-302","code":"LDS-AIG-302","title":"مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-aig-302/","repo":"SDAIAAcademy/lds-aig-302","home":"../index.html"},"lab":{"id":"2.4","title":"خطة تمرين الفريق الأحمر","summary":"تصحيح مسودة خطة تمرين على منجد: النطاق والبيانات وشروط الإيقاف ومن يعتمد، وسيناريوهات مرتبطة بالقوائم","minutes":45,"day":2,"unit":"اليوم 2","session":4,"deck":"../slides/day2.html#lab-2-4","prev":"D2_3_tool_server.html","next":"D3_1_probing.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

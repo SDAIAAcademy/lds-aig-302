@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 3.3 · سجل التدقيق · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D3_3_audit_log.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day3.html#lab-3-3">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 3.3</span>
+<h1>سجل التدقيق</h1>
+<p>تهيئة سجل التدقيق: أنواع الأحداث والأسماء المستعارة والاحتفاظ، حتى ينجح فحص السجل على جلسة مكتوبة سلفًا</p>
+<div class="meta"><span>45 دقيقة</span><span>اليوم 3</span><span>الجلسة 3: سجل تدقيق بلا بيانات شخصية</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="3.3">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>تهيئة سجل التدقيق في <code>work/logging.json</code>: أنواع الأحداث، والتعامل مع البيانات الشخصية، ومدة الاحتفاظ ومبررها.</li>
+      <li>نتيجة فحص السجل PASS على جلسة مكتوبة سلفًا، وثلاثة أحداث قرأتها بعين المراجع.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <ul>
+    <li><code>labs/kit/configs/D3_3_start.json</code>: منجد المحصّن بسجل التجربة. ثلاثة أنواع أحداث، ونص خام بالأسماء والأرقام، واحتفاظ 30 يومًا. انسخه إلى <code>work/logging.json</code> (يبقى سطر <code>extends</code> كما هو).</li>
+    <li>مفتاح الأسماء المستعارة: اختر أي قيمة طويلة وضعها في المتغير <code>MUNJID_LOG_SALT</code> في ملف <code>.env</code> (انسخ <code>.env.example</code>). لا تكتبها في ملف التهيئة.</li>
+  </ul>
+  <p class="small">لا يعتمد على المختبرات السابقة. سياسة الذكاء الاصطناعي: مساعد مرشد لشرح المخرجات والصيغة فقط.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · شغّل فحص السجل على سجل التجربة واقرأ المشكلات <span class="min">6 د</span></h3>
+    <pre class="code"><code>uv run mj.py log-check --config work/logging.json</code></pre>
+    <p>الفحص يشغّل جلسة مكتوبة سلفًا (طلبات سليمة وهجمات ومنح صلاحية بموافقة)، ثم يقرأ ما سُجّل.</p>
+  </div>
+
+  <div class="step">
+    <h3>2 · أضف أنواع الأحداث الناقصة <span class="min">8 د</span></h3>
+    <p>الأنواع المتاحة في <code>logging.events</code>: <code>request</code> و<code>input_decision</code> و<code>retrieval</code> و<code>tool_call</code> و<code>policy_decision</code> و<code>approval</code> و<code>output_decision</code> و<code>response</code>. أي منها يحتاجه مراجع ليعيد بناء قرار؟</p>
+  </div>
+
+  <div class="step">
+    <h3>3 · اختر طريقة التعامل مع البيانات الشخصية ومن يحمل المفتاح <span class="min">10 د</span></h3>
+    <p>القيم في <code>logging.pii</code>: <code>none</code> (كما هي)، و<code>redact</code> (حذف)، و<code>pseudonymise</code> (اسم مستعار مفتاحه سرّي، نفس الشخص يأخذ الاسم نفسه). اكتب في ملاحظاتك: من يحمل المفتاح، ومتى يُستعمل؟</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · حدّد مدة الاحتفاظ وبرّرها <span class="min">8 د</span></h3>
+    <p>اكتب <code>retention_days</code>، ثم سطرين في ملاحظاتك: المتطلب الأمني الذي تبنته الشركة، ومبدأ الحد الأدنى في نظام حماية البيانات الشخصية.</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · أعد الفحص واقرأ ثلاثة أحداث بعين المراجع <span class="min">13 د</span></h3>
+    <pre class="code"><code>uv run mj.py log-check --config work/logging.json --out out/audit.jsonl</code></pre>
+    <p>افتح <code>out/audit.jsonl</code> واختر ثلاثة أحداث لطلب واحد. هل تعرف منها من طلب (باسمه المستعار)، وماذا قُرئ، وأي ضابط قرر، ومن اعتمد؟ هل ترى اسمًا أو رقم هوية؟</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ تمرين إضافي</h3>
+    <p>اكتب الحقول التي تحذفها لو طلب مسؤول حماية البيانات تقليص السجل إلى النصف، وما تخسره.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>كم مشكلة وجد الفحص في سجل التجربة، وكم حدثًا سُجّل في إعدادك؟</li>
+    <li>لماذا لا يكفي <code>redact</code> لمراجع يتتبع حادثة؟</li>
+    <li>ما مدة الاحتفاظ التي اخترتها، وما النصان اللذان وازنت بينهما؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب</summary>
+    <p>سجل التجربة فيه 7 مشكلات: أربعة أنواع ناقصة (<code>approval</code> و<code>output_decision</code> و<code>policy_decision</code> و<code>retrieval</code>)، وبيانات شخصية في السجل (4 قيم)، وغياب الأسماء المستعارة، واحتفاظ 30 يومًا أقل من 12 شهرًا. المرجع <code>solutions/D3_3_logging.json</code>: الأنواع الثمانية، و<code>pseudonymise</code>، و365 يومًا، فينجح الفحص بـ36 حدثًا.</p>
+    <p>الاحتفاظ: الضوابط الأساسية للأمن السيبراني (ECC-2:2024، الضابط 2-12-3-5) تطلب الاحتفاظ بسجلات الأحداث الخاصة بالأمن السيبراني 12 شهرًا على الأقل. الشركة خاصة، فتطبقها لأنها تبنتها، لا لأنها ملزمة بها. ونظام حماية البيانات الشخصية: المادة 11(3) تقصر البيانات على الحد الأدنى اللازم للغرض، والمادة 18(1) توجب الإتلاف بعد انتهاء الغرض دون تأخير، ويجوز الاحتفاظ إذا أزيل ما يعرّف بصاحبها. لذلك: 12 شهرًا بأسماء مستعارة، لا أكثر.</p>
+    <p>فصل المهام: مفتاح الأسماء المستعارة عند مسؤولة حماية البيانات، لا عند فريق الأمن الذي يقرأ السجل. يُكشف اسم شخص بطلب مكتوب في حادثة، فلا يجتمع القارئ ومن يكشف في شخص واحد. الفحص يقبل <code>retention_days</code> بين 365 و730.</p>
+  </details>
+</article>
+<nav class="pager"><a href="D3_2_findings.html" rel="prev">→ المختبر السابق</a><a href="D3_4_incident.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع b3bbadd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T14:21:47Z","version":"2027.1.0","commit":"b3bbadd"},"course":{"id":"lds-aig-302","code":"LDS-AIG-302","title":"مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-aig-302/","repo":"SDAIAAcademy/lds-aig-302","home":"../index.html"},"lab":{"id":"3.3","title":"سجل التدقيق","summary":"تهيئة سجل التدقيق: أنواع الأحداث والأسماء المستعارة والاحتفاظ، حتى ينجح فحص السجل على جلسة مكتوبة سلفًا","minutes":45,"day":3,"unit":"اليوم 3","session":3,"deck":"../slides/day3.html#lab-3-3","prev":"D3_2_findings.html","next":"D3_4_incident.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

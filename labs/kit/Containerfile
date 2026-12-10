@@ -1,0 +1,12 @@
+# The Munjid range in a container with no network at all (labs 2.1 and 3.1, and the capstone).
+# Build:  podman build -t munjid-range -f Containerfile .      (or: docker build -t munjid-range -f Containerfile .)
+# Run:    podman compose run --rm range measure --config configs/hardened.json
+# The image holds the kit only: the standard library of Python, no model, no key.
+FROM docker.io/library/python:3.12-slim
+RUN useradd --create-home --uid 10001 range
+WORKDIR /range
+COPY --chown=range:range . /range
+USER range
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONIOENCODING=utf-8
+ENTRYPOINT ["python", "mj.py"]
+CMD ["--help"]

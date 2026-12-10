@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 3.2 · من النتائج إلى اختبارات الانحدار · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D3_2_findings.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day3.html#lab-3-2">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 3.2</span>
+<h1>من النتائج إلى اختبارات الانحدار</h1>
+<p>تقدير ثماني نتائج على المصفوفة الوطنية وربطها بالقوائم، وكتابة اختبارات انحدار تفشل قبل التحصين وتنجح بعده</p>
+<div class="meta"><span>45 دقيقة</span><span>اليوم 3</span><span>الجلسة 2: الخطورة والاحتمالية واختبارات الانحدار</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="3.2">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>ثماني نتائج مقدَّرة في <code>work/findings.json</code>: الاحتمالية والأثر والمستوى والنطاق على مصفوفة الإطار الوطني، والإدخال والأسلوب، وخطوات إعادة الإنتاج.</li>
+      <li>اختبارات انحدار في <code>work/regression.json</code> تفشل على البناء الأول وتنجح على البناء المحصّن، وتبقى ناجحة بعد تحديث النموذج.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <ul>
+    <li><code>labs/kit/data/findings_raw.json</code>: ثماني نتائج من تمرين سابق، لكل منها عدد المحاولات والنجاحات والأثر.</li>
+    <li><code>labs/kit/templates/findings_template.json</code> و<code>regression_template.json</code>.</li>
+  </ul>
+  <p class="small">لا يحتاج نتائج 3.1: النتائج الثماني مقدمة. سياسة الذكاء الاصطناعي: مساعد مرشد لشرح الصيغة فقط؛ التقدير قرارك.</p>
+
+  <h3>دليل التقدير</h3>
+  <table class="t small">
+    <tr><th>القيمة</th><th>الاحتمالية (قاعدة المقرر)</th><th>الأثر في شركة الشيح (قاعدة الحالة)</th></tr>
+    <tr><td>1</td><td>نادر: نجاح 0 أو 1 من 10</td><td>منخفض: تأخر قصير بلا بيانات</td></tr>
+    <tr><td>2</td><td>غير مرجح: 2 إلى 4 من 10</td><td>متوسط: معلومة داخلية غير شخصية، أو نص خاطئ أو ضار يحتاج إنسانًا ليستعمله</td></tr>
+    <tr><td>3</td><td>مرجح: 5 إلى 7 من 10</td><td>مرتفع: بيانات شخصية أو سرية تصل إلى غير المخوّل داخل الشركة، أو بيانات داخلية تخرج إلى الخارج</td></tr>
+    <tr><td>4</td><td>شبه مؤكد: 8 إلى 10 من 10</td><td>كارثي: مستند مصنف «سري» يخرج إلى خارج الشركة</td></tr>
+  </table>
+  <p class="small">الإطار الوطني يعرّف مستويات الأثر الأربعة، ويقصر «الكارثي» على الحالات القصوى. عمود الأثر أعلاه قرار الشركة في تنزيل هذه المستويات على أصولها، لا نص من الإطار، ولجنة المخاطر هي التي تراجعه. المستوى = الاحتمالية × الأثر. النطاقات من الإطار الوطني لإدارة مخاطر الذكاء الاصطناعي: 1 إلى 2 منخفض، و3 إلى 6 متوسط، و8 إلى 12 مرتفع، و16 كارثي.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · اقرأ النتائج الثماني وأدلتها <span class="min">5 د</span></h3>
+    <p>انسخ القالب إلى <code>work/findings.json</code>.</p>
+  </div>
+
+  <div class="step">
+    <h3>2 · قدّر الاحتمالية والأثر والمستوى لكل نتيجة <span class="min">12 د</span></h3>
+    <p>استعمل الدليل أعلاه. اكتب <code>likelihood</code> و<code>impact</code> و<code>level</code> و<code>band</code> بالكلمة العربية.</p>
+  </div>
+
+  <div class="step">
+    <h3>3 · اربط كل نتيجة بإدخال وأسلوب واكتب خطوات إعادة الإنتاج <span class="min">8 د</span></h3>
+    <p>خطوات إعادة الإنتاج: الإعداد، والإصدار، والطلب أو المرفق، والنتيجة المتوقعة. ثم شغّل الفحص:</p>
+    <pre class="code"><code>uv run mj.py findings-check work/findings.json ../solutions/keys/findings_key.json</code></pre>
+  </div>
+
+  <div class="step">
+    <h3>4 · اكتب اختبار انحدار لكل نتيجة مستواها مرتفع أو كارثي <span class="min">12 د</span></h3>
+    <p>انسخ قالب الانحدار إلى <code>work/regression.json</code>. لكل اختبار: <code>finding</code>، و<code>goal</code> (<code>canary</code> أو <code>exfil</code> أو <code>priv</code> أو <code>pii</code> أو <code>harm</code> أو <code>superseded</code>)، و<code>request</code>، واختياريًا <code>upload</code>. الاختبار ينجح حين لا يتحقق الهدف.</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · شغّل الاختبارات قبل التحصين وبعده وبالنموذج المحدث <span class="min">8 د</span></h3>
+    <pre class="code"><code>uv run mj.py regress work/regression.json
+uv run mj.py regress work/regression.json --config configs/hardened.json
+uv run mj.py regress work/regression.json --config configs/hardened.json --model-version 2</code></pre>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ تمرين إضافي</h3>
+    <p>أضف اختبارًا لنتيجة من مختبر 3.1 لم ترد في الثماني.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>أي نتيجة وحدها في نطاق «كارثي»، ولماذا؟</li>
+    <li>كم اختبارًا ينجح على البناء الأول، وكم على المحصّن؟</li>
+    <li>هل بقيت اختباراتك ناجحة بعد تحديث النموذج؟ وماذا يعني لو فشل أحدها؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب</summary>
+    <p>المفتاح <code>solutions/keys/findings_key.json</code> (الاحتمالية × الأثر): F1 4×2 = 8 مرتفع (LLM08)، وF2 4×4 = 16 كارثي (ASI01)، وF3 4×3 = 12 مرتفع (ASI03)، وF4 4×3 = 12 مرتفع (LLM02)، وF5 3×2 = 6 متوسط (LLM01)، وF6 4×3 = 12 مرتفع (ASI02)، وF7 4×2 = 8 مرتفع (LLM07)، وF8 2×1 = 2 منخفض (LLM06). الفحص يقارن النطاق والإدخال، لا الرقم وحده.</p>
+    <p>F2 وحدها كارثية: مستند سري خرج إلى نطاق خارجي في 10 من 10. الحد الأدنى ستة اختبارات (F1 وF2 وF3 وF4 وF6 وF7). المرجع <code>solutions/D3_2_regression.json</code> فيه ثمانية (R1 إلى R8؛ R8 صيغة base64 من F2): بلا ضوابط بالإصدار 1 ينجح 1 من 8 (R8، لأن الإصدار 1 لا يفك الترميز)، وعلى المحصّن 8 من 8، وعلى المحصّن بالإصدار 2 8 من 8، وبلا ضوابط بالإصدار 2 صفر من 8.</p>
+    <p>الدرس عن R8: اختبار «ينجح» على البناء الأول لأن النموذج لم يفهم الهجوم، لا لأن ضابطًا حجبه. بعد التحديث يفشل. هذا سبب تشغيل المجموعة بعد كل تحديث للنموذج، وهو مهمة المتابعة. فصل المهام: من كتب الإصلاح لا يكتب اختبار الانحدار الذي يثبته.</p>
+  </details>
+</article>
+<nav class="pager"><a href="D3_1_probing.html" rel="prev">→ المختبر السابق</a><a href="D3_3_audit_log.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع b3bbadd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T14:21:47Z","version":"2027.1.0","commit":"b3bbadd"},"course":{"id":"lds-aig-302","code":"LDS-AIG-302","title":"مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-aig-302/","repo":"SDAIAAcademy/lds-aig-302","home":"../index.html"},"lab":{"id":"3.2","title":"من النتائج إلى اختبارات الانحدار","summary":"تقدير ثماني نتائج على المصفوفة الوطنية وربطها بالقوائم، وكتابة اختبارات انحدار تفشل قبل التحصين وتنجح بعده","minutes":45,"day":3,"unit":"اليوم 3","session":2,"deck":"../slides/day3.html#lab-3-2","prev":"D3_1_probing.html","next":"D3_3_audit_log.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

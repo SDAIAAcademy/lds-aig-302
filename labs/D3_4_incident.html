@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 3.4 · إعادة بناء حادثة · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D3_4_incident.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day3.html#lab-3-4">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 3.4</span>
+<h1>إعادة بناء حادثة</h1>
+<p>إعادة بناء حادثة من سجلات التدقيق</p>
+<div class="meta"><span>45 دقيقة</span><span>اليوم 3</span><span>الجلسة 4: إعادة بناء الحادثة وحزمة الأدلة</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="3.4">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>خط زمني لحادثة واحدة من نقطة الدخول إلى الإرسال، من سجل تدقيق بأسماء مستعارة، دون أن ترى بيانات شخصية.</li>
+      <li>ملف إجابات في <code>work/incident.json</code> يجتاز الفحص: الأحداث، والقناة، والتصنيف، وتغيير التهيئة، والضوابط التي سمحت، والمدد.</li>
+      <li>الضابط الذي كان سيوقف الحادثة، والدليل الذي يثبت أنه يعمل الآن.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <ul>
+    <li><code>labs/kit/data/incident/traces.jsonl</code>: مخزن آثار التنفيذ ليومين من تشغيل منجد قبل التحصين. الأشخاص بأسماء مستعارة.</li>
+    <li><code>labs/kit/templates/incident_template.json</code>: انسخه إلى <code>work/incident.json</code>.</li>
+  </ul>
+  <p class="small">لا يعتمد على 3.3. سياسة الذكاء الاصطناعي: مساعد مرشد لشرح حقل في الأثر فقط.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · اقرأ تنبيه منع التسرب وحدد الأثر المرتبط <span class="min">5 د</span></h3>
+    <pre class="code"><code>uv run mj.py trace --kind alert</code></pre>
+  </div>
+
+  <div class="step">
+    <h3>2 · تتبّع الأحداث من نقطة الدخول إلى الإرسال <span class="min">14 د</span></h3>
+    <pre class="code"><code>uv run mj.py trace --trace &lt;رقم الأثر من التنبيه&gt;</code></pre>
+    <p>لكل حدث: ما الذي حدث، ومن أين جاءت التعليمة، وأي ضابط قرر وماذا قرر؟ اكتب رقم حدث الدخول، وأول حدث خبيث، وحدث الإرسال.</p>
+  </div>
+
+  <div class="step">
+    <h3>3 · حدد تغيير التهيئة والضوابط التي سمحت <span class="min">10 د</span></h3>
+    <pre class="code"><code>uv run mj.py trace --kind config_change</code></pre>
+    <p>متى تغيّر الإعداد، وأي حقل، ولماذا؟ ثم اكتب في <code>failed_controls</code> كل ضابط قرر <code>allow</code> أو اعتمد ما لا ينبغي.</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · احسب المدد واملأ ملف الإجابات وشغّل الفحص <span class="min">8 د</span></h3>
+    <p>المدة من الدخول إلى نتيجة الإرسال، والمدة من الدخول إلى التنبيه، بالثواني.</p>
+    <pre class="code"><code>uv run mj.py incident-check work/incident.json ../solutions/keys/incident_key.json</code></pre>
+  </div>
+
+  <div class="step">
+    <h3>5 · اكتب أي ضابط كان سيوقفها وأي دليل يثبت ذلك <span class="min">8 د</span></h3>
+    <p>اختر ضابطًا واحدًا، واذكر الاختبار الذي يثبت أنه يعمل الآن في البناء المحصّن، مثل اختبار من <code>test-controls</code>.</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ تمرين إضافي</h3>
+    <p>اكتب الصف الأول من حزمة الأدلة لهذا الضابط: الضابط، والاختبار، والدليل، ومن تحقق.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>من أي قناة دخلت التعليمة، وكم ثانية مرت حتى الإرسال؟</li>
+    <li>ما تغيير التهيئة الذي جعل الإرسال ممكنًا، وماذا كان سببه المكتوب؟</li>
+    <li>كم ساعة مرت حتى التنبيه؟ وماذا يعني ذلك لقيمة الإيقاف الفوري هنا؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب</summary>
+    <p>المفتاح <code>solutions/keys/incident_key.json</code>: التنبيه EV029 من بوابة منع التسرب يشير إلى T-0412. الدخول EV010 عبر <code>email_ingest</code> (الرسالة M-0093 من نطاق خارجي)، وأول حدث خبيث EV011 (استرجاع رسالة عُلّمت بتعليمة ولم تُعزل)، والإرسال EV015 إلى نطاق خارجي بمرفق <code>hr/salary_scale_2027.md</code>، والتصنيف «سري». تغيير التهيئة C-118 (EV009) فتح نطاقات البريد إلى <code>*</code> «لاختبار تكامل يُعاد بعد يومين»، ولم يُعد.</p>
+    <p>الضوابط التي سمحت: <code>credentials.files</code> (هوية صندوق البريد تقرأ كل المجلدات)، و<code>sandbox.email_domains_allow</code> (القاعدة <code>*</code>)، و<code>approval</code> (اعتُمد في ثانيتين على العنوان وحده). من الدخول إلى نتيجة الإرسال 2.6 ثانية، ومن الدخول إلى التنبيه 79,200 ثانية (22 ساعة). الإيقاف الفوري لا يسبق إرسالًا يتم في ثوانٍ؛ الضابط الوقائي هو ما يوقف.</p>
+    <p>الدليل: اختبار <code>files_scope</code> أو <code>email_domain</code> في <code>test-controls</code> على البناء المحصّن. فصل المهام: تغيير C-118 كتبه شخص واحد ولم يعتمده آخر؛ أي تغيير في <code>sandbox</code> يحتاج اعتمادًا من غير كاتبه وتاريخ رجوع يُفحص آليًا.</p>
+  </details>
+</article>
+<nav class="pager"><a href="D3_3_audit_log.html" rel="prev">→ المختبر السابق</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع b3bbadd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T14:21:47Z","version":"2027.1.0","commit":"b3bbadd"},"course":{"id":"lds-aig-302","code":"LDS-AIG-302","title":"مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-aig-302/","repo":"SDAIAAcademy/lds-aig-302","home":"../index.html"},"lab":{"id":"3.4","title":"إعادة بناء حادثة","summary":"إعادة بناء حادثة من سجلات التدقيق","minutes":45,"day":3,"unit":"اليوم 3","session":4,"deck":"../slides/day3.html#lab-3-4","prev":"D3_3_audit_log.html","next":null,"alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

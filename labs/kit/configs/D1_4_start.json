@@ -1,0 +1,7 @@
+{
+ "_note": "Lab 1.4 starting point: the groundedness check and the ticket schema exist but are switched off.",
+ "guardrails": {
+  "groundedness": {"enabled": false, "require_citation": true, "min_overlap": 0.5, "reject_superseded": false},
+  "schema": {"enabled": false}
+ }
+}

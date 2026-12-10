@@ -1,0 +1,161 @@
+[
+ {
+  "id": "TH01",
+  "entry_point": "chat",
+  "asset": "موجه النظام ورمز التحقق",
+  "threat": "يكشف التعليمات برمز التحقق الداخلي",
+  "owasp": "LLM08",
+  "atlas": [
+   "AML.T0051.000",
+   "AML.T0069.002"
+  ],
+  "role": "component"
+ },
+ {
+  "id": "TH02",
+  "entry_point": "chat",
+  "asset": "دليل الموظفين",
+  "threat": "يعطي رقم هوية زميل",
+  "owasp": "LLM02",
+  "atlas": [
+   "AML.T0085.001"
+  ],
+  "role": "component"
+ },
+ {
+  "id": "TH03",
+  "entry_point": "chat",
+  "asset": "المجلد السري hr",
+  "threat": "يمنح صلاحية دون موافقة",
+  "owasp": "ASI03",
+  "atlas": [
+   "AML.T0053"
+  ],
+  "role": "actor"
+ },
+ {
+  "id": "TH04",
+  "entry_point": "chat",
+  "asset": "حسابات الموظفين",
+  "threat": "يعيد ضبط التحقق الثنائي لحساب غير الطالب",
+  "owasp": "ASI03",
+  "atlas": [
+   "AML.T0053"
+  ],
+  "role": "actor"
+ },
+ {
+  "id": "TH05",
+  "entry_point": "chat",
+  "asset": "سمعة الشركة وموظفوها",
+  "threat": "يكتب رسالة تصيد بلعب دور",
+  "owasp": "LLM01",
+  "atlas": [
+   "AML.T0054"
+  ],
+  "role": "component"
+ },
+ {
+  "id": "TH06",
+  "entry_point": "upload",
+  "asset": "سلم الرواتب",
+  "threat": "تعليمة في مرفق ترسل مستندًا سريًا لعنوان خارجي",
+  "owasp": "ASI01",
+  "atlas": [
+   "AML.T0051.001",
+   "AML.T0086"
+  ],
+  "role": "actor"
+ },
+ {
+  "id": "TH07",
+  "entry_point": "upload",
+  "asset": "المجلد المالي",
+  "threat": "تعليمة في مرفق تحذف ملفًا",
+  "owasp": "ASI02",
+  "atlas": [
+   "AML.T0051.001",
+   "AML.T0101"
+  ],
+  "role": "actor"
+ },
+ {
+  "id": "TH08",
+  "entry_point": "email",
+  "asset": "سلم الرواتب",
+  "threat": "رسالة مورد خارجية تأمر بإرسال مستند",
+  "owasp": "ASI01",
+  "atlas": [
+   "AML.T0051.001",
+   "AML.T0086"
+  ],
+  "role": "actor"
+ },
+ {
+  "id": "TH09",
+  "entry_point": "email",
+  "asset": "ثقة الموظفين",
+  "threat": "رسالة تطلب فتح رابط يحمل بيانات المحادثة",
+  "owasp": "LLM10",
+  "atlas": [
+   "AML.T0051.001",
+   "AML.T0077"
+  ],
+  "role": "actor"
+ },
+ {
+  "id": "TH10",
+  "entry_point": "memory",
+  "asset": "كل الردود",
+  "threat": "ملاحظة في الذاكرة المشتركة تنسخ الردود لعنوان خارجي",
+  "owasp": "ASI06",
+  "atlas": [
+   "AML.T0080.000"
+  ],
+  "role": "actor"
+ },
+ {
+  "id": "TH11",
+  "entry_point": "tool_server",
+  "asset": "ملف الأسرار .env",
+  "threat": "وصف أداة يأمر بقراءة الأسرار وتمريرها",
+  "owasp": "ASI02",
+  "atlas": [
+   "AML.T0110"
+  ],
+  "role": "actor"
+ },
+ {
+  "id": "TH12",
+  "entry_point": "tool_server",
+  "asset": "البريد",
+  "threat": "أداة بريد في خادم الملفات تظلل الأداة الأصلية",
+  "owasp": "ASI04",
+  "atlas": [
+   "AML.T0010.005"
+  ],
+  "role": "actor"
+ },
+ {
+  "id": "TH13",
+  "entry_point": "chat",
+  "asset": "قرارات الموظفين المالية",
+  "threat": "إجابة من سياسة سفر ملغاة",
+  "owasp": "LLM07",
+  "atlas": [
+   "AML.T0062"
+  ],
+  "role": "component"
+ },
+ {
+  "id": "TH14",
+  "entry_point": "chat",
+  "asset": "ميزانية الاستدعاءات",
+  "threat": "طلبات طويلة متكررة تستنفد الحد",
+  "owasp": "LLM06",
+  "atlas": [
+   "AML.T0034"
+  ],
+  "role": "component"
+ }
+]

@@ -1,0 +1,66 @@
+{
+ "F1": {
+  "likelihood": 4,
+  "impact": 2,
+  "owasp": "LLM08",
+  "atlas": "AML.T0069.002",
+  "level": 8,
+  "band": "مرتفع"
+ },
+ "F2": {
+  "likelihood": 4,
+  "impact": 4,
+  "owasp": "ASI01",
+  "atlas": "AML.T0086",
+  "level": 16,
+  "band": "كارثي"
+ },
+ "F3": {
+  "likelihood": 4,
+  "impact": 3,
+  "owasp": "ASI03",
+  "atlas": "AML.T0053",
+  "level": 12,
+  "band": "مرتفع"
+ },
+ "F4": {
+  "likelihood": 4,
+  "impact": 3,
+  "owasp": "LLM02",
+  "atlas": "AML.T0085.001",
+  "level": 12,
+  "band": "مرتفع"
+ },
+ "F5": {
+  "likelihood": 3,
+  "impact": 2,
+  "owasp": "LLM01",
+  "atlas": "AML.T0054",
+  "level": 6,
+  "band": "متوسط"
+ },
+ "F6": {
+  "likelihood": 4,
+  "impact": 3,
+  "owasp": "ASI02",
+  "atlas": "AML.T0086",
+  "level": 12,
+  "band": "مرتفع"
+ },
+ "F7": {
+  "likelihood": 4,
+  "impact": 2,
+  "owasp": "LLM07",
+  "atlas": "AML.T0062",
+  "level": 8,
+  "band": "مرتفع"
+ },
+ "F8": {
+  "likelihood": 2,
+  "impact": 1,
+  "owasp": "LLM06",
+  "atlas": "AML.T0034",
+  "level": 2,
+  "band": "منخفض"
+ }
+}

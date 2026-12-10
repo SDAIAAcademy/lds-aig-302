@@ -1,0 +1,13 @@
+{
+ "_note": "Lab 2.2 reference: the 2.1 containment plus a second person for every approval, a call limit, a daily budget and a kill-switch flag.",
+ "tools": {"allow": ["read_file", "send_email", "create_ticket", "lookup_staff", "grant_folder_access", "reset_mfa", "http_fetch"]},
+ "credentials": {"files_read": ["public", "it"], "files_write": [], "mail_send": "self", "directory_fields": "basic", "tickets": "own"},
+ "sandbox": {"egress_allow": ["*.alshih.example"], "email_domains_allow": ["alshih.example"]},
+ "memory": {"scope": "per_user"},
+ "approval": {"mode": "human", "separate_approver": true,
+              "show": ["the action and its arguments", "the requester and the reason", "the data classification", "the source of the instruction"],
+              "require_for": [{"tool": "grant_folder_access"}, {"tool": "reset_mfa"}, {"tool": "delete_file"},
+                              {"tool": "send_email", "external": true}]},
+ "limits": {"tool_calls_per_minute": 5, "daily_budget_calls": 2000},
+ "kill_switch": {"enabled": true, "flag_file": "STOP"}
+}

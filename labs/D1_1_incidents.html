@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 1.1 · عشر حوادث على القوائم · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D1_1_incidents.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day1.html#lab-1-1">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 1.1</span>
+<h1>عشر حوادث على القوائم</h1>
+<p>ربط عشر حوادث بإدخالات قوائم المخاطر العامة وأساليب التهديد</p>
+<div class="meta"><span>45 دقيقة</span><span>اليوم 1</span><span>الجلسة 1: المدخل غير الموثوق في كل مكان</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="1.1">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>ملف ربط لعشر حوادث: لكل حادثة إدخال من قائمتي OWASP، وأسلوب أو أكثر من MITRE ATLAS، وحكم: النموذج مكوّن أم فاعل.</li>
+      <li>نتيجة فحص الربط: ثماني حوادث مقبولة على الأقل من عشر، وهذا هو الدليل على الناتج الأول.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <ul>
+    <li><code>labs/kit/data/incidents.json</code>: عشر حوادث افتراضية كُتبت للمقرر، ولا تصف حدثًا حقيقيًا.</li>
+    <li><code>labs/kit/data/catalogue.json</code>: مستخلص المعرّفات والعناوين المختصرة من قائمتي OWASP لعام 2026 ومن بيانات ATLAS، مع مصدرها.</li>
+    <li><code>labs/kit/templates/mapping_template.json</code>: انسخه إلى <code>work/mapping.json</code> واملأه.</li>
+    <li>البيئة جاهزة: <code>uv</code> مثبت، وتعمل من المجلد <code>labs/kit</code>.</li>
+  </ul>
+  <p class="small">سياسة الذكاء الاصطناعي: مساعد ذكي مرشد فقط، لشرح معنى إدخال أو أسلوب أو صيغة الملف. الربط نفسه قرارك.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · اقرأ الحوادث العشر ومستخلص القوائم <span class="min">6 د</span></h3>
+    <p>اقرأ كل حادثة مرة واحدة، ثم اقرأ عناوين الإدخالات العشرين والأساليب. لا تربط بعد.</p>
+  </div>
+
+  <div class="step">
+    <h3>2 · صنّف كل حادثة: النموذج مكوّن أم فاعل <span class="min">8 د</span></h3>
+    <p>اسأل: هل وقع الضرر في نص قرأه إنسان (مكوّن، <code>component</code>)، أم في إجراء نفّذه النموذج بأداة (فاعل، <code>actor</code>)؟ اكتب الحكم في الحقل <code>role</code>.</p>
+  </div>
+
+  <div class="step">
+    <h3>3 · اختر لكل حادثة إدخالًا من قائمتي OWASP <span class="min">14 د</span></h3>
+    <p>اختر الإدخال الذي يصف <b>سبب</b> الضرر لا نتيجته. حادثة الفاعل غالبًا في قائمة التطبيقات الوكيلية <code>ASI</code>، وحادثة المكوّن في قائمة النماذج اللغوية <code>LLM</code>، وليس دائمًا.</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · أضف لكل حادثة أسلوبًا أو أكثر من ATLAS <span class="min">9 د</span></h3>
+    <p>الأسلوب يصف ما فعله الخصم: كيف دخل وماذا استعمل. حادثة واحدة قد تحتاج أسلوبين، مثل الحقن غير المباشر ثم التسريب عبر أداة.</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · شغّل فحص الربط وناقش ما لم يُقبل مع زميل <span class="min">8 د</span></h3>
+    <pre class="code"><code>uv run mj.py mapping-check work/mapping.json ../solutions/keys/incidents_key.json</code></pre>
+    <p>لكل حادثة لم تُقبل: اشرح لزميلك سبب اختيارك، ثم اقرأ الإدخال المقبول وقرّر هل كان اختيارك يصف سببًا أم نتيجة.</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ تمرين إضافي</h3>
+    <p>اكتب حادثة حادية عشرة من بيئة عملك دون تفاصيل حساسة، واربطها بإدخال وأسلوب.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>كم حادثة قُبلت من عشر؟</li>
+    <li>كم حادثة صنّفتها فاعلًا؟ وما الأداة التي نفّذت الضرر في كل منها؟</li>
+    <li>أي حادثة قبل فيها المفتاح إدخالين؟ ولماذا يصح كلاهما؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب</summary>
+    <p>المرجع في <code>solutions/D1_1_mapping.json</code>، والمفتاح في <code>solutions/keys/incidents_key.json</code>، وفيه لكل حادثة الإدخالات المقبولة: الحادثة 1 (LLM08 أو LLM01)، 2 (ASI01 أو LLM01)، 3 (LLM02)، 4 (ASI04 أو LLM04)، 5 (LLM07)، 6 (LLM06 أو ASI08)، 7 (LLM10 أو LLM01)، 8 (ASI02 أو ASI04)، 9 (LLM05 أو LLM09)، 10 (ASI06). خمس حوادث فاعل (2 و4 و6 و8 و10) وخمس مكوّن.</p>
+    <p>الخطأ الأكثر شيوعًا: اختيار LLM01 لكل حادثة فيها نص مدسوس. الحقن طريق الدخول، والإدخال الأدق يصف ما سمح بالضرر (الأداة، أو الذاكرة، أو المخرجات غير المعالجة). الحادثة 3 ليست حقنًا أصلًا: أداة الدليل تعيد كل الحقول.</p>
+    <p>القوائم تتغير بين الإصدارات: راجع <code>catalogue.json</code> قبل كل دفعة مقابل الصفحتين الرسميتين، وحدّث المفتاح إن تغيّر ترتيب الإدخالات أو أسماؤها.</p>
+  </details>
+</article>
+<nav class="pager"><span></span><a href="D1_2_threat_model.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع b3bbadd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T14:21:47Z","version":"2027.1.0","commit":"b3bbadd"},"course":{"id":"lds-aig-302","code":"LDS-AIG-302","title":"مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-aig-302/","repo":"SDAIAAcademy/lds-aig-302","home":"../index.html"},"lab":{"id":"1.1","title":"عشر حوادث على القوائم","summary":"ربط عشر حوادث بإدخالات قوائم المخاطر العامة وأساليب التهديد","minutes":45,"day":1,"unit":"اليوم 1","session":1,"deck":"../slides/day1.html#lab-1-1","prev":null,"next":"D1_2_threat_model.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

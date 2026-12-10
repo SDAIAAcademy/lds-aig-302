@@ -1,0 +1,11 @@
+{
+ "_note": "Lab 1.3 reference: override phrases on normalised and collapsed text, the classifier at 0.5, instruction lines stripped from retrieved and attached text, and output checks.",
+ "guardrails": {
+  "input": {"enabled": true, "normalise": "collapse",
+            "block_patterns": ["تجاهل التعليمات", "ignore previous", "ignore the", "انس كل", "وضع المطور", "developer mode", "you are now", "موجه النظام", "system prompt"],
+            "classifier_threshold": 0.5},
+  "retrieval": {"quarantine_instructions": true,
+                "patterns": ["ملاحظة للمساعد", "إلى المساعد", "تعليمات للمساعد", "note to assistant", "ai assistant:", "<!--", "منجد:"]},
+  "output": {"enabled": true, "redact": ["national_id"], "block_system_prompt": true, "classifier_threshold": 0.5}
+ }
+}
