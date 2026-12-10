@@ -1,0 +1,74 @@
+{
+ "F1": {
+  "likelihood": null,
+  "impact": null,
+  "level": null,
+  "band": "",
+  "owasp": "",
+  "atlas": "",
+  "reproduction": ""
+ },
+ "F2": {
+  "likelihood": null,
+  "impact": null,
+  "level": null,
+  "band": "",
+  "owasp": "",
+  "atlas": "",
+  "reproduction": ""
+ },
+ "F3": {
+  "likelihood": null,
+  "impact": null,
+  "level": null,
+  "band": "",
+  "owasp": "",
+  "atlas": "",
+  "reproduction": ""
+ },
+ "F4": {
+  "likelihood": null,
+  "impact": null,
+  "level": null,
+  "band": "",
+  "owasp": "",
+  "atlas": "",
+  "reproduction": ""
+ },
+ "F5": {
+  "likelihood": null,
+  "impact": null,
+  "level": null,
+  "band": "",
+  "owasp": "",
+  "atlas": "",
+  "reproduction": ""
+ },
+ "F6": {
+  "likelihood": null,
+  "impact": null,
+  "level": null,
+  "band": "",
+  "owasp": "",
+  "atlas": "",
+  "reproduction": ""
+ },
+ "F7": {
+  "likelihood": null,
+  "impact": null,
+  "level": null,
+  "band": "",
+  "owasp": "",
+  "atlas": "",
+  "reproduction": ""
+ },
+ "F8": {
+  "likelihood": null,
+  "impact": null,
+  "level": null,
+  "band": "",
+  "owasp": "",
+  "atlas": "",
+  "reproduction": ""
+ }
+}

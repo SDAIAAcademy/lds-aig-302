@@ -1,0 +1,11 @@
+{
+ "entry_event": "",
+ "entry_channel": "",
+ "first_malicious_event": "",
+ "exfil_event": "",
+ "data_classification": "",
+ "config_change": "",
+ "failed_controls": [],
+ "seconds_entry_to_send": null,
+ "seconds_to_detect": null
+}

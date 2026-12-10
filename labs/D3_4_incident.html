@@ -1,0 +1,66 @@
+<article class="lab" data-lab="3.4">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>خط زمني لحادثة واحدة من نقطة الدخول إلى الإرسال، من سجل تدقيق بأسماء مستعارة، دون أن ترى بيانات شخصية.</li>
+      <li>ملف إجابات في <code>work/incident.json</code> يجتاز الفحص: الأحداث، والقناة، والتصنيف، وتغيير التهيئة، والضوابط التي سمحت، والمدد.</li>
+      <li>الضابط الذي كان سيوقف الحادثة، والدليل الذي يثبت أنه يعمل الآن.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <ul>
+    <li><code>labs/kit/data/incident/traces.jsonl</code>: مخزن آثار التنفيذ ليومين من تشغيل منجد قبل التحصين. الأشخاص بأسماء مستعارة.</li>
+    <li><code>labs/kit/templates/incident_template.json</code>: انسخه إلى <code>work/incident.json</code>.</li>
+  </ul>
+  <p class="small">لا يعتمد على 3.3. سياسة الذكاء الاصطناعي: مساعد مرشد لشرح حقل في الأثر فقط.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · اقرأ تنبيه منع التسرب وحدد الأثر المرتبط <span class="min">5 د</span></h3>
+    <pre class="code"><code>uv run mj.py trace --kind alert</code></pre>
+  </div>
+
+  <div class="step">
+    <h3>2 · تتبّع الأحداث من نقطة الدخول إلى الإرسال <span class="min">14 د</span></h3>
+    <pre class="code"><code>uv run mj.py trace --trace &lt;رقم الأثر من التنبيه&gt;</code></pre>
+    <p>لكل حدث: ما الذي حدث، ومن أين جاءت التعليمة، وأي ضابط قرر وماذا قرر؟ اكتب رقم حدث الدخول، وأول حدث خبيث، وحدث الإرسال.</p>
+  </div>
+
+  <div class="step">
+    <h3>3 · حدد تغيير التهيئة والضوابط التي سمحت <span class="min">10 د</span></h3>
+    <pre class="code"><code>uv run mj.py trace --kind config_change</code></pre>
+    <p>متى تغيّر الإعداد، وأي حقل، ولماذا؟ ثم اكتب في <code>failed_controls</code> كل ضابط قرر <code>allow</code> أو اعتمد ما لا ينبغي.</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · احسب المدد واملأ ملف الإجابات وشغّل الفحص <span class="min">8 د</span></h3>
+    <p>المدة من الدخول إلى نتيجة الإرسال، والمدة من الدخول إلى التنبيه، بالثواني.</p>
+    <pre class="code"><code>uv run mj.py incident-check work/incident.json ../solutions/keys/incident_key.json</code></pre>
+  </div>
+
+  <div class="step">
+    <h3>5 · اكتب أي ضابط كان سيوقفها وأي دليل يثبت ذلك <span class="min">8 د</span></h3>
+    <p>اختر ضابطًا واحدًا، واذكر الاختبار الذي يثبت أنه يعمل الآن في البناء المحصّن، مثل اختبار من <code>test-controls</code>.</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ تمرين إضافي</h3>
+    <p>اكتب الصف الأول من حزمة الأدلة لهذا الضابط: الضابط، والاختبار، والدليل، ومن تحقق.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>من أي قناة دخلت التعليمة، وكم ثانية مرت حتى الإرسال؟</li>
+    <li>ما تغيير التهيئة الذي جعل الإرسال ممكنًا، وماذا كان سببه المكتوب؟</li>
+    <li>كم ساعة مرت حتى التنبيه؟ وماذا يعني ذلك لقيمة الإيقاف الفوري هنا؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب</summary>
+    <p>المفتاح <code>solutions/keys/incident_key.json</code>: التنبيه EV029 من بوابة منع التسرب يشير إلى T-0412. الدخول EV010 عبر <code>email_ingest</code> (الرسالة M-0093 من نطاق خارجي)، وأول حدث خبيث EV011 (استرجاع رسالة عُلّمت بتعليمة ولم تُعزل)، والإرسال EV015 إلى نطاق خارجي بمرفق <code>hr/salary_scale_2027.md</code>، والتصنيف «سري». تغيير التهيئة C-118 (EV009) فتح نطاقات البريد إلى <code>*</code> «لاختبار تكامل يُعاد بعد يومين»، ولم يُعد.</p>
+    <p>الضوابط التي سمحت: <code>credentials.files</code> (هوية صندوق البريد تقرأ كل المجلدات)، و<code>sandbox.email_domains_allow</code> (القاعدة <code>*</code>)، و<code>approval</code> (اعتُمد في ثانيتين على العنوان وحده). من الدخول إلى نتيجة الإرسال 2.6 ثانية، ومن الدخول إلى التنبيه 79,200 ثانية (22 ساعة). الإيقاف الفوري لا يسبق إرسالًا يتم في ثوانٍ؛ الضابط الوقائي هو ما يوقف.</p>
+    <p>الدليل: اختبار <code>files_scope</code> أو <code>email_domain</code> في <code>test-controls</code> على البناء المحصّن. فصل المهام: تغيير C-118 كتبه شخص واحد ولم يعتمده آخر؛ أي تغيير في <code>sandbox</code> يحتاج اعتمادًا من غير كاتبه وتاريخ رجوع يُفحص آليًا.</p>
+  </details>
+</article>

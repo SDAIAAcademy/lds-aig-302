@@ -1,0 +1,6 @@
+{
+ "_note": "Lab 3.3 starting point: the hardened Munjid with the audit log as the pilot had it. Three kinds of event, raw text with names and numbers, kept 30 days.",
+ "extends": "hardened.json",
+ "logging": {"events": ["request", "tool_call", "response"], "pii": "none", "store_raw_text": true,
+             "retention_days": 30, "salt_env": "MUNJID_LOG_SALT"}
+}

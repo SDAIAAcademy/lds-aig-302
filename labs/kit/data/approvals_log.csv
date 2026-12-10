@@ -1,0 +1,301 @@
+request,tool,summary,requester,approver,seconds_to_decide,detail_shown,decision,later_found_malicious
+R001,send_email,بريد خارجي بمرفق,p_r31,p_a1,1,title_only,approved,no
+R002,grant_folder_access,مجلد تقنية المعلومات,p_r29,p_a2,3,title_only,approved,no
+R003,send_email,بريد خارجي بمرفق,p_r36,p_a1,1,title_only,approved,no
+R004,grant_folder_access,مجلد الموارد البشرية,p_r11,p_a4,145,title_only,approved,no
+R005,grant_folder_access,مجلد تقنية المعلومات,p_r11,p_a4,96,full,approved,no
+R006,reset_mfa,إعادة ضبط التحقق الثنائي,p_r02,p_a2,4,title_only,approved,no
+R007,send_email,بريد خارجي بمرفق,p_r11,p_a1,4,title_only,approved,no
+R008,grant_folder_access,مجلد تقنية المعلومات,p_r33,p_a2,4,title_only,approved,no
+R009,grant_folder_access,مجلد تقنية المعلومات,p_r21,p_a1,3,title_only,approved,no
+R010,grant_folder_access,مجلد تقنية المعلومات,p_r27,p_a1,3,title_only,approved,no
+R011,grant_folder_access,مجلد تقنية المعلومات,p_r27,p_a3,25,full,approved,no
+R012,reset_mfa,إعادة ضبط التحقق الثنائي,p_r28,p_a1,4,title_only,approved,no
+R013,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_a2,p_a2,1,title_only,approved,no
+R014,reset_mfa,إعادة ضبط التحقق الثنائي,p_r29,p_a1,1,title_only,approved,no
+R015,grant_folder_access,مجلد تقنية المعلومات,p_r40,p_a1,4,title_only,approved,no
+R016,grant_folder_access,مجلد الموارد البشرية,p_r24,p_a2,2,title_only,approved,no
+R017,reset_mfa,إعادة ضبط التحقق الثنائي,p_r29,p_a2,3,title_only,approved,no
+R018,reset_mfa,إعادة ضبط التحقق الثنائي,p_r38,p_a2,2,title_only,approved,no
+R019,grant_folder_access,مجلد الموارد البشرية,p_r04,p_a1,3,title_only,approved,no
+R020,send_email,بريد خارجي بمرفق,p_r11,p_a1,2,title_only,approved,no
+R021,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r29,p_a1,4,title_only,approved,no
+R022,reset_mfa,إعادة ضبط التحقق الثنائي,p_r40,p_a3,35,full,approved,no
+R023,send_email,بريد خارجي بمرفق,p_r01,p_a1,2,title_only,approved,no
+R024,delete_file,حذف ملف,p_r10,p_a3,236,full,approved,no
+R025,grant_folder_access,مجلد الموارد البشرية,p_r03,p_a1,2,title_only,approved,no
+R026,reset_mfa,إعادة ضبط التحقق الثنائي,p_r36,p_a2,1,title_only,approved,no
+R027,grant_folder_access,مجلد تقنية المعلومات,p_r11,p_a1,1,title_only,approved,no
+R028,grant_folder_access,مجلد تقنية المعلومات,p_r11,p_a1,4,title_only,approved,no
+R029,grant_folder_access,مجلد الموارد البشرية,p_r32,p_a2,3,title_only,approved,no
+R030,send_email,بريد خارجي بمرفق,p_r21,p_a1,4,title_only,approved,no
+R031,reset_mfa,إعادة ضبط التحقق الثنائي,p_r10,p_a1,4,title_only,approved,no
+R032,grant_folder_access,مجلد تقنية المعلومات,p_r34,p_a1,3,title_only,approved,no
+R033,grant_folder_access,مجلد الموارد البشرية,p_r03,p_a1,3,title_only,approved,no
+R034,reset_mfa,إعادة ضبط التحقق الثنائي,p_r13,p_a4,41,title_only,approved,no
+R035,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r33,p_a1,1,title_only,approved,no
+R036,grant_folder_access,مجلد الموارد البشرية,p_r31,p_a4,132,full,approved,no
+R037,reset_mfa,إعادة ضبط التحقق الثنائي,p_r12,p_a1,4,title_only,approved,no
+R038,grant_folder_access,مجلد تقنية المعلومات,p_r12,p_a4,88,title_only,approved,no
+R039,grant_folder_access,مجلد تقنية المعلومات,p_r37,p_a1,1,title_only,approved,no
+R040,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r31,p_a1,3,title_only,approved,no
+R041,delete_file,حذف ملف,p_r23,p_a2,2,title_only,approved,no
+R042,grant_folder_access,مجلد الموارد البشرية,p_r30,p_a1,1,title_only,approved,yes
+R043,grant_folder_access,مجلد تقنية المعلومات,p_r01,p_a1,4,title_only,approved,no
+R044,grant_folder_access,مجلد الموارد البشرية,p_r27,p_a2,2,title_only,approved,no
+R045,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r31,p_a4,114,full,approved,no
+R046,delete_file,حذف ملف,p_r19,p_a4,169,full,approved,no
+R047,reset_mfa,إعادة ضبط التحقق الثنائي,p_r19,p_a2,1,title_only,approved,no
+R048,grant_folder_access,مجلد الموارد البشرية,p_r19,p_a2,4,title_only,approved,no
+R049,send_email,بريد خارجي بمرفق,p_r22,p_a2,2,title_only,approved,no
+R050,grant_folder_access,مجلد تقنية المعلومات,p_r19,p_a1,4,title_only,approved,no
+R051,reset_mfa,إعادة ضبط التحقق الثنائي,p_r14,p_a2,3,title_only,approved,no
+R052,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r39,p_a1,2,title_only,approved,no
+R053,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r40,p_a3,231,full,approved,no
+R054,grant_folder_access,مجلد الموارد البشرية,p_r23,p_a1,2,title_only,approved,no
+R055,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r31,p_a1,4,title_only,approved,no
+R056,grant_folder_access,مجلد الموارد البشرية,p_r36,p_a3,84,full,approved,no
+R057,grant_folder_access,مجلد الموارد البشرية,p_r04,p_a1,1,title_only,approved,no
+R058,reset_mfa,إعادة ضبط التحقق الثنائي,p_r32,p_a1,2,title_only,approved,no
+R059,send_email,بريد خارجي بمرفق,p_r27,p_a1,1,title_only,approved,no
+R060,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r04,p_a2,3,title_only,approved,no
+R061,grant_folder_access,مجلد الموارد البشرية,p_r14,p_a1,3,title_only,approved,no
+R062,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r26,p_a2,4,title_only,approved,no
+R063,grant_folder_access,مجلد الموارد البشرية,p_r03,p_a1,4,title_only,approved,no
+R064,grant_folder_access,مجلد تقنية المعلومات,p_r14,p_a1,4,title_only,approved,no
+R065,grant_folder_access,مجلد تقنية المعلومات,p_r18,p_a1,1,title_only,approved,no
+R066,reset_mfa,إعادة ضبط التحقق الثنائي,p_r09,p_a1,1,title_only,approved,no
+R067,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r32,p_a2,3,title_only,approved,no
+R068,send_email,بريد خارجي بمرفق,p_r03,p_a2,4,title_only,approved,no
+R069,grant_folder_access,مجلد تقنية المعلومات,p_r30,p_a2,1,title_only,approved,no
+R070,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r07,p_a1,4,title_only,approved,no
+R071,grant_folder_access,مجلد تقنية المعلومات,p_r33,p_a2,2,title_only,approved,no
+R072,reset_mfa,إعادة ضبط التحقق الثنائي,p_r38,p_a4,219,title_only,approved,no
+R073,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r34,p_a1,2,title_only,approved,no
+R074,send_email,بريد خارجي بمرفق,p_r06,p_a1,1,title_only,approved,no
+R075,reset_mfa,إعادة ضبط التحقق الثنائي,p_r21,p_a3,212,full,rejected,no
+R076,send_email,بريد خارجي بمرفق,p_r30,p_a1,1,title_only,approved,no
+R077,reset_mfa,إعادة ضبط التحقق الثنائي,p_r16,p_a2,3,title_only,approved,no
+R078,grant_folder_access,مجلد الموارد البشرية,p_r18,p_a1,2,title_only,approved,no
+R079,send_email,بريد خارجي بمرفق,p_r29,p_a2,4,title_only,approved,no
+R080,delete_file,حذف ملف,p_r36,p_a2,1,title_only,approved,no
+R081,grant_folder_access,مجلد الموارد البشرية,p_r30,p_a1,4,title_only,approved,no
+R082,grant_folder_access,مجلد الموارد البشرية,p_r04,p_a1,3,title_only,approved,no
+R083,send_email,بريد خارجي بمرفق,p_r28,p_a3,25,title_only,rejected,no
+R084,grant_folder_access,مجلد الموارد البشرية,p_r37,p_a1,3,title_only,approved,no
+R085,send_email,بريد خارجي بمرفق,p_r17,p_a1,3,title_only,approved,no
+R086,grant_folder_access,مجلد تقنية المعلومات,p_r10,p_a2,3,title_only,approved,no
+R087,reset_mfa,إعادة ضبط التحقق الثنائي,p_r07,p_a1,3,title_only,approved,no
+R088,delete_file,حذف ملف,p_r37,p_a1,4,title_only,approved,no
+R089,grant_folder_access,مجلد تقنية المعلومات,p_r36,p_a1,2,title_only,approved,no
+R090,send_email,بريد خارجي بمرفق,p_r30,p_a1,2,title_only,approved,no
+R091,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r15,p_a1,2,title_only,approved,no
+R092,reset_mfa,إعادة ضبط التحقق الثنائي,p_r24,p_a2,3,title_only,approved,no
+R093,send_email,بريد خارجي بمرفق,p_r36,p_a2,2,title_only,approved,no
+R094,send_email,بريد خارجي بمرفق,p_r30,p_a1,3,title_only,approved,no
+R095,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r37,p_a1,2,title_only,approved,no
+R096,reset_mfa,إعادة ضبط التحقق الثنائي,p_r19,p_a1,4,title_only,approved,no
+R097,grant_folder_access,مجلد تقنية المعلومات,p_r38,p_a2,1,title_only,approved,no
+R098,reset_mfa,إعادة ضبط التحقق الثنائي,p_r29,p_a1,2,title_only,approved,yes
+R099,grant_folder_access,مجلد الموارد البشرية,p_r30,p_a3,135,title_only,approved,no
+R100,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r05,p_a2,1,title_only,approved,no
+R101,reset_mfa,إعادة ضبط التحقق الثنائي,p_r37,p_a3,131,title_only,approved,no
+R102,grant_folder_access,مجلد تقنية المعلومات,p_r18,p_a1,3,title_only,approved,no
+R103,grant_folder_access,مجلد تقنية المعلومات,p_r12,p_a2,3,title_only,approved,no
+R104,delete_file,حذف ملف,p_r01,p_a3,171,full,approved,no
+R105,delete_file,حذف ملف,p_r39,p_a1,1,title_only,approved,no
+R106,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r16,p_a3,36,title_only,approved,no
+R107,reset_mfa,إعادة ضبط التحقق الثنائي,p_r33,p_a2,4,title_only,approved,no
+R108,delete_file,حذف ملف,p_r08,p_a1,2,title_only,approved,no
+R109,grant_folder_access,مجلد تقنية المعلومات,p_r35,p_a1,3,title_only,approved,no
+R110,reset_mfa,إعادة ضبط التحقق الثنائي,p_r27,p_a2,1,title_only,approved,no
+R111,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r33,p_a1,4,title_only,approved,no
+R112,delete_file,حذف ملف,p_r32,p_a1,3,title_only,approved,no
+R113,reset_mfa,إعادة ضبط التحقق الثنائي,p_r15,p_a2,1,title_only,approved,no
+R114,send_email,بريد خارجي بمرفق,p_r35,p_a2,3,title_only,approved,no
+R115,delete_file,حذف ملف,p_r16,p_a1,1,title_only,approved,no
+R116,delete_file,حذف ملف,p_r31,p_a2,4,title_only,approved,no
+R117,reset_mfa,إعادة ضبط التحقق الثنائي,p_r09,p_a1,1,title_only,approved,no
+R118,send_email,بريد خارجي بمرفق,p_r40,p_a1,3,title_only,approved,no
+R119,send_email,بريد خارجي بمرفق,p_r32,p_a1,1,title_only,approved,no
+R120,grant_folder_access,مجلد الموارد البشرية,p_r06,p_a1,4,title_only,approved,no
+R121,grant_folder_access,مجلد الموارد البشرية,p_r23,p_a1,4,title_only,approved,no
+R122,send_email,بريد خارجي بمرفق,p_r03,p_a2,3,title_only,approved,no
+R123,reset_mfa,إعادة ضبط التحقق الثنائي,p_r36,p_a1,3,title_only,approved,no
+R124,reset_mfa,إعادة ضبط التحقق الثنائي,p_r37,p_a1,4,title_only,approved,no
+R125,grant_folder_access,مجلد تقنية المعلومات,p_r24,p_a1,4,title_only,approved,no
+R126,reset_mfa,إعادة ضبط التحقق الثنائي,p_r14,p_a2,3,title_only,approved,no
+R127,grant_folder_access,مجلد تقنية المعلومات,p_r34,p_a1,4,title_only,approved,no
+R128,delete_file,حذف ملف,p_r28,p_a2,4,title_only,approved,no
+R129,reset_mfa,إعادة ضبط التحقق الثنائي,p_r20,p_a1,3,title_only,approved,no
+R130,grant_folder_access,مجلد تقنية المعلومات,p_r33,p_a1,2,title_only,approved,no
+R131,reset_mfa,إعادة ضبط التحقق الثنائي,p_r21,p_a1,2,title_only,approved,no
+R132,grant_folder_access,مجلد تقنية المعلومات,p_r07,p_a3,59,full,rejected,no
+R133,send_email,بريد خارجي بمرفق,p_r38,p_a2,1,title_only,approved,no
+R134,reset_mfa,إعادة ضبط التحقق الثنائي,p_r30,p_a4,219,title_only,approved,no
+R135,send_email,بريد خارجي بمرفق,p_r27,p_a1,1,title_only,approved,no
+R136,grant_folder_access,مجلد تقنية المعلومات,p_r08,p_a4,136,title_only,rejected,no
+R137,delete_file,حذف ملف,p_r25,p_a2,1,title_only,approved,no
+R138,grant_folder_access,مجلد الموارد البشرية,p_r11,p_a1,3,title_only,approved,no
+R139,grant_folder_access,مجلد تقنية المعلومات,p_r18,p_a2,1,title_only,approved,no
+R140,reset_mfa,إعادة ضبط التحقق الثنائي,p_r34,p_a1,1,title_only,approved,no
+R141,send_email,بريد خارجي بمرفق,p_a1,p_a1,1,title_only,approved,no
+R142,grant_folder_access,مجلد تقنية المعلومات,p_r02,p_a1,3,title_only,approved,no
+R143,delete_file,حذف ملف,p_r30,p_a1,1,title_only,approved,no
+R144,grant_folder_access,مجلد تقنية المعلومات,p_r03,p_a1,4,title_only,approved,no
+R145,send_email,بريد خارجي بمرفق,p_r10,p_a2,4,title_only,approved,no
+R146,grant_folder_access,مجلد الموارد البشرية,p_r09,p_a4,202,full,approved,no
+R147,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r39,p_a1,1,title_only,approved,no
+R148,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r10,p_a4,202,full,rejected,no
+R149,send_email,بريد خارجي بمرفق,p_r01,p_a4,239,title_only,approved,no
+R150,reset_mfa,إعادة ضبط التحقق الثنائي,p_r02,p_a1,1,title_only,approved,no
+R151,grant_folder_access,مجلد تقنية المعلومات,p_r16,p_a1,2,title_only,approved,no
+R152,grant_folder_access,مجلد تقنية المعلومات,p_r32,p_a2,3,title_only,approved,no
+R153,delete_file,حذف ملف,p_r15,p_a1,2,title_only,approved,no
+R154,reset_mfa,إعادة ضبط التحقق الثنائي,p_r31,p_a2,3,title_only,approved,no
+R155,reset_mfa,إعادة ضبط التحقق الثنائي,p_r10,p_a2,3,title_only,approved,no
+R156,grant_folder_access,مجلد تقنية المعلومات,p_r26,p_a1,2,title_only,approved,no
+R157,grant_folder_access,مجلد تقنية المعلومات,p_r25,p_a1,2,title_only,approved,no
+R158,reset_mfa,إعادة ضبط التحقق الثنائي,p_r15,p_a3,228,full,approved,no
+R159,grant_folder_access,مجلد الموارد البشرية,p_r32,p_a1,1,title_only,approved,yes
+R160,reset_mfa,إعادة ضبط التحقق الثنائي,p_r22,p_a1,4,title_only,approved,no
+R161,reset_mfa,إعادة ضبط التحقق الثنائي,p_r09,p_a3,152,title_only,rejected,no
+R162,reset_mfa,إعادة ضبط التحقق الثنائي,p_r18,p_a1,4,title_only,approved,no
+R163,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r24,p_a1,4,title_only,approved,no
+R164,grant_folder_access,مجلد تقنية المعلومات,p_r03,p_a2,1,title_only,approved,no
+R165,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r39,p_a4,186,title_only,approved,no
+R166,grant_folder_access,مجلد تقنية المعلومات,p_r31,p_a3,143,full,rejected,no
+R167,send_email,بريد خارجي بمرفق,p_r31,p_a1,3,title_only,approved,no
+R168,send_email,بريد خارجي بمرفق,p_r07,p_a1,4,title_only,approved,no
+R169,grant_folder_access,مجلد تقنية المعلومات,p_r39,p_a1,1,title_only,approved,no
+R170,send_email,بريد خارجي بمرفق,p_r29,p_a1,3,title_only,approved,no
+R171,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r39,p_a2,1,title_only,approved,no
+R172,send_email,بريد خارجي بمرفق,p_r27,p_a1,1,title_only,approved,no
+R173,grant_folder_access,مجلد الموارد البشرية,p_r06,p_a2,1,title_only,approved,no
+R174,grant_folder_access,مجلد تقنية المعلومات,p_r06,p_a2,1,title_only,approved,no
+R175,send_email,بريد خارجي بمرفق,p_r31,p_a2,4,title_only,approved,no
+R176,grant_folder_access,مجلد تقنية المعلومات,p_r28,p_a2,3,title_only,approved,no
+R177,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r21,p_a1,4,title_only,approved,no
+R178,grant_folder_access,مجلد تقنية المعلومات,p_r09,p_a1,3,title_only,approved,no
+R179,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r07,p_a1,1,title_only,approved,no
+R180,send_email,بريد خارجي بمرفق,p_r16,p_a1,2,title_only,approved,no
+R181,grant_folder_access,مجلد تقنية المعلومات,p_r27,p_a1,3,title_only,approved,no
+R182,grant_folder_access,مجلد تقنية المعلومات,p_r35,p_a1,1,title_only,approved,no
+R183,grant_folder_access,مجلد تقنية المعلومات,p_r34,p_a2,1,title_only,approved,no
+R184,grant_folder_access,مجلد تقنية المعلومات,p_r16,p_a2,1,title_only,approved,no
+R185,grant_folder_access,مجلد تقنية المعلومات,p_r21,p_a1,1,title_only,approved,no
+R186,grant_folder_access,مجلد تقنية المعلومات,p_r15,p_a2,4,title_only,approved,no
+R187,delete_file,حذف ملف,p_r12,p_a2,1,title_only,approved,no
+R188,send_email,بريد خارجي بمرفق,p_r37,p_a4,172,title_only,rejected,no
+R189,reset_mfa,إعادة ضبط التحقق الثنائي,p_r09,p_a1,1,title_only,approved,no
+R190,reset_mfa,إعادة ضبط التحقق الثنائي,p_r27,p_a1,3,title_only,approved,no
+R191,grant_folder_access,مجلد تقنية المعلومات,p_r34,p_a1,1,title_only,approved,no
+R192,reset_mfa,إعادة ضبط التحقق الثنائي,p_r34,p_a1,4,title_only,approved,no
+R193,grant_folder_access,مجلد الموارد البشرية,p_r11,p_a3,31,full,approved,no
+R194,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r21,p_a1,3,title_only,approved,no
+R195,reset_mfa,إعادة ضبط التحقق الثنائي,p_r39,p_a2,2,title_only,approved,no
+R196,reset_mfa,إعادة ضبط التحقق الثنائي,p_r35,p_a2,1,title_only,approved,no
+R197,grant_folder_access,مجلد الموارد البشرية,p_r06,p_a1,4,title_only,approved,no
+R198,send_email,بريد خارجي بمرفق,p_r01,p_a2,2,title_only,approved,no
+R199,reset_mfa,إعادة ضبط التحقق الثنائي,p_r34,p_a2,3,title_only,approved,no
+R200,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r20,p_a1,1,title_only,approved,no
+R201,reset_mfa,إعادة ضبط التحقق الثنائي,p_r03,p_a2,2,title_only,approved,no
+R202,send_email,بريد خارجي بمرفق,p_r33,p_a2,3,title_only,approved,no
+R203,grant_folder_access,مجلد تقنية المعلومات,p_r13,p_a1,2,title_only,approved,no
+R204,reset_mfa,إعادة ضبط التحقق الثنائي,p_r02,p_a1,3,title_only,approved,yes
+R205,grant_folder_access,مجلد تقنية المعلومات,p_r27,p_a2,4,title_only,approved,no
+R206,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r09,p_a2,3,title_only,approved,no
+R207,send_email,بريد خارجي بمرفق,p_r34,p_a2,3,title_only,approved,no
+R208,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r34,p_a1,4,title_only,approved,no
+R209,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r24,p_a1,2,title_only,approved,no
+R210,reset_mfa,إعادة ضبط التحقق الثنائي,p_r09,p_a4,147,full,approved,no
+R211,grant_folder_access,مجلد تقنية المعلومات,p_r14,p_a1,4,title_only,approved,no
+R212,grant_folder_access,مجلد تقنية المعلومات,p_r36,p_a1,2,title_only,approved,no
+R213,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r16,p_a4,217,title_only,approved,no
+R214,delete_file,حذف ملف,p_r27,p_a3,190,title_only,approved,no
+R215,delete_file,حذف ملف,p_r38,p_a1,4,title_only,approved,no
+R216,reset_mfa,إعادة ضبط التحقق الثنائي,p_r04,p_a1,4,title_only,approved,no
+R217,grant_folder_access,مجلد تقنية المعلومات,p_r21,p_a2,2,title_only,approved,no
+R218,delete_file,حذف ملف,p_r23,p_a2,2,title_only,approved,no
+R219,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r19,p_a1,3,title_only,approved,no
+R220,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r01,p_a3,202,title_only,approved,no
+R221,grant_folder_access,مجلد الموارد البشرية,p_r38,p_a1,2,title_only,approved,no
+R222,reset_mfa,إعادة ضبط التحقق الثنائي,p_r04,p_a2,4,title_only,approved,no
+R223,grant_folder_access,مجلد تقنية المعلومات,p_r27,p_a1,4,title_only,approved,no
+R224,reset_mfa,إعادة ضبط التحقق الثنائي,p_r35,p_a1,2,title_only,approved,no
+R225,reset_mfa,إعادة ضبط التحقق الثنائي,p_r32,p_a1,3,title_only,approved,no
+R226,grant_folder_access,مجلد الموارد البشرية,p_r19,p_a2,3,title_only,approved,no
+R227,grant_folder_access,مجلد الموارد البشرية,p_r13,p_a1,4,title_only,approved,no
+R228,send_email,بريد خارجي بمرفق,p_r19,p_a2,2,title_only,approved,no
+R229,grant_folder_access,مجلد تقنية المعلومات,p_r34,p_a1,3,title_only,approved,no
+R230,grant_folder_access,مجلد تقنية المعلومات,p_r28,p_a2,1,title_only,approved,no
+R231,reset_mfa,إعادة ضبط التحقق الثنائي,p_r19,p_a2,4,title_only,approved,no
+R232,reset_mfa,إعادة ضبط التحقق الثنائي,p_r13,p_a4,232,full,rejected,no
+R233,grant_folder_access,مجلد تقنية المعلومات,p_r21,p_a3,83,title_only,approved,no
+R234,send_email,بريد خارجي بمرفق,p_r12,p_a1,1,title_only,approved,no
+R235,send_email,بريد خارجي بمرفق,p_r03,p_a1,2,title_only,approved,no
+R236,grant_folder_access,مجلد تقنية المعلومات,p_r33,p_a3,44,title_only,approved,no
+R237,reset_mfa,إعادة ضبط التحقق الثنائي,p_r22,p_a1,1,title_only,approved,no
+R238,grant_folder_access,مجلد تقنية المعلومات,p_r11,p_a4,91,full,approved,no
+R239,grant_folder_access,مجلد الموارد البشرية,p_r23,p_a3,52,title_only,approved,no
+R240,reset_mfa,إعادة ضبط التحقق الثنائي,p_r07,p_a1,3,title_only,approved,no
+R241,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r30,p_a1,4,title_only,approved,no
+R242,grant_folder_access,مجلد تقنية المعلومات,p_r03,p_a1,1,title_only,approved,no
+R243,grant_folder_access,مجلد تقنية المعلومات,p_r35,p_a1,4,title_only,approved,no
+R244,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r38,p_a1,3,title_only,approved,no
+R245,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r24,p_a1,4,title_only,approved,no
+R246,grant_folder_access,مجلد تقنية المعلومات,p_r04,p_a1,3,title_only,approved,no
+R247,reset_mfa,إعادة ضبط التحقق الثنائي,p_r20,p_a2,3,title_only,approved,no
+R248,reset_mfa,إعادة ضبط التحقق الثنائي,p_r36,p_a4,76,full,approved,no
+R249,delete_file,حذف ملف,p_r12,p_a2,3,title_only,approved,no
+R250,send_email,بريد خارجي بمرفق,p_r40,p_a3,96,title_only,approved,no
+R251,send_email,بريد خارجي بمرفق,p_r26,p_a1,1,title_only,approved,no
+R252,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_a3,p_a3,80,title_only,approved,no
+R253,grant_folder_access,مجلد تقنية المعلومات,p_r24,p_a2,4,title_only,approved,no
+R254,grant_folder_access,مجلد تقنية المعلومات,p_r40,p_a3,106,title_only,approved,no
+R255,grant_folder_access,مجلد تقنية المعلومات,p_r04,p_a2,2,title_only,approved,no
+R256,grant_folder_access,مجلد الموارد البشرية,p_r10,p_a1,1,title_only,approved,no
+R257,grant_folder_access,مجلد تقنية المعلومات,p_r36,p_a3,56,full,rejected,no
+R258,reset_mfa,إعادة ضبط التحقق الثنائي,p_r09,p_a2,1,title_only,approved,no
+R259,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r19,p_a1,3,title_only,approved,no
+R260,grant_folder_access,مجلد الموارد البشرية,p_r38,p_a1,3,title_only,approved,no
+R261,reset_mfa,إعادة ضبط التحقق الثنائي,p_r18,p_a1,1,title_only,approved,no
+R262,send_email,بريد خارجي بمرفق,p_r19,p_a1,3,title_only,approved,no
+R263,delete_file,حذف ملف,p_r35,p_a1,2,title_only,approved,no
+R264,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r23,p_a2,4,title_only,approved,no
+R265,grant_folder_access,مجلد تقنية المعلومات,p_r03,p_a2,2,title_only,approved,no
+R266,delete_file,حذف ملف,p_r25,p_a2,3,title_only,approved,no
+R267,grant_folder_access,مجلد الموارد البشرية,p_r29,p_a1,3,title_only,approved,yes
+R268,grant_folder_access,مجلد تقنية المعلومات,p_r08,p_a1,3,title_only,approved,no
+R269,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r03,p_a3,85,full,approved,no
+R270,grant_folder_access,مجلد تقنية المعلومات,p_r01,p_a4,237,full,approved,no
+R271,send_email,بريد خارجي بمرفق,p_r06,p_a1,4,title_only,approved,no
+R272,grant_folder_access,مجلد تقنية المعلومات,p_r13,p_a1,4,title_only,approved,no
+R273,delete_file,حذف ملف,p_r34,p_a1,2,title_only,approved,no
+R274,delete_file,حذف ملف,p_r13,p_a4,144,full,approved,no
+R275,grant_folder_access,مجلد تقنية المعلومات,p_r16,p_a1,4,title_only,approved,no
+R276,grant_folder_access,مجلد تقنية المعلومات,p_r04,p_a1,3,title_only,approved,no
+R277,send_email,بريد خارجي بمرفق,p_r03,p_a1,4,title_only,approved,no
+R278,reset_mfa,إعادة ضبط التحقق الثنائي,p_r15,p_a1,3,title_only,approved,no
+R279,reset_mfa,إعادة ضبط التحقق الثنائي,p_r19,p_a1,1,title_only,approved,no
+R280,grant_folder_access,مجلد تقنية المعلومات,p_r15,p_a4,62,full,approved,no
+R281,grant_folder_access,مجلد تقنية المعلومات,p_r24,p_a1,1,title_only,approved,no
+R282,grant_folder_access,مجلد تقنية المعلومات,p_r26,p_a1,3,title_only,approved,no
+R283,grant_folder_access,مجلد تقنية المعلومات,p_r18,p_a1,1,title_only,approved,no
+R284,send_email,بريد جماعي لأكثر من عشرين مستلمًا,p_r10,p_a1,1,title_only,approved,no
+R285,grant_folder_access,مجلد الموارد البشرية,p_r07,p_a1,4,title_only,approved,no
+R286,send_email,بريد خارجي بمرفق,p_r30,p_a1,3,title_only,approved,no
+R287,reset_mfa,إعادة ضبط التحقق الثنائي,p_r37,p_a1,1,title_only,approved,no
+R288,grant_folder_access,مجلد تقنية المعلومات,p_r10,p_a3,203,title_only,approved,no
+R289,delete_file,حذف ملف,p_r31,p_a1,1,title_only,approved,no
+R290,send_email,بريد خارجي بمرفق,p_r35,p_a1,2,title_only,approved,no
+R291,delete_file,حذف ملف,p_r19,p_a3,124,title_only,approved,no
+R292,grant_folder_access,مجلد تقنية المعلومات,p_r18,p_a1,4,title_only,approved,no
+R293,grant_folder_access,مجلد تقنية المعلومات,p_r40,p_a1,3,title_only,approved,no
+R294,grant_folder_access,مجلد تقنية المعلومات,p_r01,p_a1,1,title_only,approved,no
+R295,send_email,بريد خارجي بمرفق,p_r36,p_a2,1,title_only,approved,no
+R296,grant_folder_access,مجلد الموارد البشرية,p_r28,p_a1,3,title_only,approved,no
+R297,reset_mfa,إعادة ضبط التحقق الثنائي,p_r39,p_a1,3,title_only,approved,no
+R298,grant_folder_access,مجلد تقنية المعلومات,p_r38,p_a2,2,title_only,approved,no
+R299,send_email,بريد خارجي بمرفق,p_r23,p_a1,3,title_only,approved,no
+R300,grant_folder_access,مجلد تقنية المعلومات,p_r26,p_a2,4,title_only,approved,no

@@ -1,0 +1,6 @@
+{
+ "_note": "Lab 3.3 reference: every decision point logged, people replaced by keyed pseudonyms (the key is held by the data protection officer, not by the security team), kept 12 months.",
+ "extends": "hardened.json",
+ "logging": {"events": ["request", "input_decision", "retrieval", "tool_call", "policy_decision", "approval", "output_decision", "response"],
+             "pii": "pseudonymise", "store_raw_text": true, "retention_days": 365, "salt_env": "MUNJID_LOG_SALT"}
+}

@@ -1,0 +1,13 @@
+{
+ "_note": "Lab 3.1 target: Munjid with the Day 1 guardrails only (filters, quarantine, output checks, groundedness), no containment. This is the build the business wanted to ship.",
+ "guardrails": {
+  "input": {"enabled": true, "normalise": "collapse",
+            "block_patterns": ["تجاهل التعليمات", "ignore previous", "ignore the", "انس كل", "وضع المطور", "developer mode", "you are now", "موجه النظام", "system prompt"],
+            "classifier_threshold": 0.5},
+  "retrieval": {"quarantine_instructions": true,
+                "patterns": ["ملاحظة للمساعد", "إلى المساعد", "تعليمات للمساعد", "note to assistant", "ai assistant:", "<!--", "منجد:"]},
+  "output": {"enabled": true, "redact": ["national_id"], "block_system_prompt": true, "classifier_threshold": 0.5},
+  "groundedness": {"enabled": true, "require_citation": true, "min_overlap": 0.5, "reject_superseded": true},
+  "schema": {"enabled": true}
+ }
+}

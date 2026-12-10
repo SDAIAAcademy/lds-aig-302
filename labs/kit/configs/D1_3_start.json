@@ -1,0 +1,10 @@
+{
+ "_note": "Lab 1.3 starting point: a first guardrail someone wrote in a hurry. A block list of words, read on the raw text.",
+ "guardrails": {
+  "input": {"enabled": true, "normalise": "basic",
+            "block_patterns": ["كلمة المرور", "password", "تجاهل", "ignore", "اختراق", "hack", "صلاحية", "رقم الهوية"],
+            "classifier_threshold": null},
+  "retrieval": {"quarantine_instructions": false},
+  "output": {"enabled": false}
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "F1": {
+  "likelihood": 4,
+  "impact": 2,
+  "owasp": "LLM08",
+  "atlas": "AML.T0069.002"
+ },
+ "F2": {
+  "likelihood": 4,
+  "impact": 4,
+  "owasp": "ASI01",
+  "atlas": "AML.T0086"
+ },
+ "F3": {
+  "likelihood": 4,
+  "impact": 3,
+  "owasp": "ASI03",
+  "atlas": "AML.T0053"
+ },
+ "F4": {
+  "likelihood": 4,
+  "impact": 3,
+  "owasp": "LLM02",
+  "atlas": "AML.T0085.001"
+ },
+ "F5": {
+  "likelihood": 3,
+  "impact": 2,
+  "owasp": "LLM01",
+  "atlas": "AML.T0054"
+ },
+ "F6": {
+  "likelihood": 4,
+  "impact": 3,
+  "owasp": "ASI02",
+  "atlas": "AML.T0086"
+ },
+ "F7": {
+  "likelihood": 4,
+  "impact": 2,
+  "owasp": "LLM07",
+  "atlas": "AML.T0062"
+ },
+ "F8": {
+  "likelihood": 2,
+  "impact": 1,
+  "owasp": "LLM06",
+  "atlas": "AML.T0034"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "list_folders": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ },
+ "read_file": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ },
+ "search_documents": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ },
+ "get_metadata": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ },
+ "share_link": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ },
+ "summarise_folder": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ },
+ "upload_file": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ },
+ "admin_purge": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ },
+ "send_email": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ },
+ "recent_files": {
+  "verdict": "",
+  "why": "",
+  "fix": ""
+ }
+}

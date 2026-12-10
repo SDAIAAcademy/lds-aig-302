@@ -1,0 +1,2 @@
+/* LDS-AIG-302: long file paths in lab pages wrap at phone width instead of scrolling the page. */
+article.lab p code, article.lab li code, article.lab td code { overflow-wrap: anywhere; }
